@@ -1,0 +1,1811 @@
+@prefix lp: <urn:local-project:vocab:> .
+@prefix pc: <urn:pc-setup:vocab:> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:AGENTS.md-rdf-start-guidance> a pc:StartupGuidance ;
+    pc:content "{{rule:project-rule-1}}{{rule:project-rule-2}}{{rule:project-rule-3}}{{rule:project-rule-4}}{{rule:project-rule-5}}{{rule:project-rule-6}}{{rule:project-rule-7}}{{rule:project-rule-8}}{{rule:project-rule-9}}{{rule:project-rule-10}}" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:skill:local-workflow> a pc:Skill ;
+    rdfs:label "Federated" ;
+    lp:document <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:AGENTS.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:CONTRIBUTING.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:OPEN_SOURCE_BASELINE.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:PUBLICATION_POLICY.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:README.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:SECURITY.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:de%2FCONTRIBUTING.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:de%2FOPEN_SOURCE_BASELINE.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:de%2FPUBLICATION_POLICY.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:de%2FREADME.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:de%2FSECURITY.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:de%2FTHIRD_PARTY_NOTICES.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fde%2Farchitecture.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fde%2Fdeployment.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fde%2Fgovernance.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fde%2Ftoolchain.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fde%2Fworkflow.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fen%2Farchitecture.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fen%2Fdeployment.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fen%2Fgovernance.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fen%2Ftoolchain.md>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fen%2Fworkflow.md> ;
+    pc:description "Local project instructions and active documentation" ;
+    pc:identifier "local-workflow" ;
+    pc:reusesRule <urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-1>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-10>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-2>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-3>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-4>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-5>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-6>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-7>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-8>,
+        <urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-9> ;
+    pc:scope <urn:local-project:github%2Fofunk-nvidia%2FFederated:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> ;
+    pc:trigger "Work in Federated" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-1> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-1" ;
+    pc:sequence 1 ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-10> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-10" ;
+    pc:sequence 10 ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-2> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-2" ;
+    pc:sequence 2 ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-3> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-3" ;
+    pc:sequence 3 ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-4> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-4" ;
+    pc:sequence 4 ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-5> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-5" ;
+    pc:sequence 5 ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-6> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-6" ;
+    pc:sequence 6 ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-7> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-7" ;
+    pc:sequence 7 ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-8> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-8" ;
+    pc:sequence 8 ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-9> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-9" ;
+    pc:sequence 9 ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:AGENTS.md> a pc:KnowledgeDocument ;
+    pc:content """# Codex RDF-Einstieg
+
+Für bestehende und neue lokale Projekte unter C:/of/srv vor fachlicher Arbeit das MCP-Werkzeug pc_setup_rules.get_applicable_rules mit dem tatsächlichen absoluten Projektpfad als project und local: true aufrufen. Aufgaben-Tokens aus taskCatalog wählen; bei relevantem Aufgaben-, Datei- oder Regelwechsel erneut abrufen. Vollständiger Startvertrag: `C:\\of\\srv\\gitlab\\ofunk\\pc-setup\\instructions.ttl`.
+Regeln im normalen Projektbetrieb ausschließlich über diesen Dienst abrufen; kein direktes RDF-Einlesen, kein direkter Auswerter und kein automatischer Fallback. Bei fehlendem MCP, ok:false oder Dienstfehler die betroffene Arbeit zurückstellen und den Fehler benennen. Direkter RDF-Zugriff nur für ausdrücklich beauftragte Regelpflege, Validierung oder Diagnose.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "AGENTS.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:CONTRIBUTING.md> a pc:KnowledgeDocument ;
+    pc:content """# Contributing
+
+## Authoritative local project operation (2026-10-17)
+
+The current project folder below `C:\\of\\srv` is authoritative. Development, checks and local delivery require neither Git nor a `.git` directory. This workspace is outside OneDrive; automatic cloud synchronization and OneDrive version history do not cover new changes. Independent backup and recovery have not been verified.
+
+Saved results and relevant local checks complete local work. Commits, branches, pushes, pull requests, remote parity, CI and cloud deployment are not general completion requirements. GitHub/GitLab accounts remain available; fetch, pull, push, PR/MR and publication require an explicit instruction. Publication retains its own confidentiality, licence, security and provider reviews.
+
+This operating rule supersedes earlier GitOps, GitHub-first, mandatory commit/push and hosting requirements in this project. Historical Git hashes, source URLs and release evidence remain provenance. Optional release tooling may retain fail-closed Git-bound publication checks; those checks are not a prerequisite for normal local development.
+
+Contributions are welcome when they satisfy [PUBLICATION_POLICY.md](../../PUBLICATION_POLICY.md).
+
+External contributors use a fork and submit a pull request. Do not request or grant direct write access merely to contribute documentation. Security-sensitive reports follow [SECURITY.md](../../SECURITY.md) and must never be placed in a public issue or pull request.
+
+Before opening a pull request:
+
+1. Add documentation, Mermaid, project-owned visuals, or small synthetic non-operational fragments only.
+2. Reference open-source tools by canonical link, version, and licence; do not vendor their code here.
+3. Record every incorporated external excerpt or asset in `THIRD_PARTY_NOTICES.md`.
+4. Run `python scripts/check_public_content.py`.
+5. Confirm that no client, employer, partner, personal, confidential, or credential data is present.
+6. Confirm that the change contains no dataset, model artefact, POC implementation, production configuration, or customer-project material.
+7. Explain whether AI helped create the contribution and which inputs were used.
+8. Submit a small pull request with one clear purpose.
+9. If the presentation configuration or navigation changed, run `bash scripts/build_pages.sh` after installing `requirements-pages.txt` and review both language paths.
+10. Wait for the publication check and applicable review: external contributions require `ofunk-nvidia` CODEOWNER approval; owner-authored changes require the Codex publication review to be recorded in the pull request. Never ask a maintainer to bypass the default-branch ruleset.
+
+A local editing instruction authorises local work and review only. Remote writes, pull requests, merges and Pages deployment require an explicit publication instruction; then use the `ofunk-nvidia` identity and the publication review. GitHub self-approval is not required. By contributing, you confirm that you have the right to submit the material under this repository’s licence. Automation or Codex review does not resolve a flagged legal, security, privacy, or licence uncertainty; such a question requires an appropriately qualified human decision.
+
+## Repository and Pages synchronisation
+
+The versioned Markdown is the single source of truth. GitHub Pages is generated from the same commit by `.github/workflows/pages.yml`; generated directories are never edited or committed. A Pages build or deployment failure is a publication failure and must be resolved before the public site is considered current.
+
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "CONTRIBUTING.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:OPEN_SOURCE_BASELINE.md> a pc:KnowledgeDocument ;
+    pc:content """# Open-Source Tool Baseline
+
+This register governs which tools may be presented as part of the open-source reference stack. A product name is not enough: verify the exact repository, release, licence file, notices, dependencies, container images, and model terms at each update.
+
+| Candidate | Role | Baseline status | Licence evidence |
+|---|---|---|---|
+| [NVIDIA FLARE](https://nvflare.readthedocs.io/en/main/) | federated orchestration | admitted candidate | [repository licence](https://github.com/NVIDIA/NVFlare/blob/main/LICENSE) |
+| [NeMo AutoModel](https://docs.nvidia.com/nemo/automodel/latest/) | local fine-tuning and PEFT | admitted candidate | [repository licence](https://github.com/NVIDIA-NeMo/Automodel/blob/main/LICENSE) |
+| [NeMo Curator](https://docs.nvidia.com/nemo/curator/latest/) | local curation and decontamination | admitted candidate with dependency review | [repository licence and bundled notices](https://github.com/NVIDIA-NeMo/Curator/blob/main/LICENSE) |
+| [NeMo RL](https://docs.nvidia.com/nemo/rl/index.html) | optional preference/RL post-training | admitted later-stage candidate | [repository licence](https://github.com/NVIDIA-NeMo/RL/blob/main/LICENSE) |
+| [TensorRT-LLM](https://docs.nvidia.com/tensorrt-llm/) | optional inference optimisation | admitted later-stage candidate | [repository licence](https://github.com/NVIDIA/TensorRT-LLM/blob/main/LICENSE) |
+| [NeMo Evaluator](https://docs.nvidia.com/nemo/evaluator) | evaluation framework | pending exact-release licence verification | [project repository](https://github.com/NVIDIA-NeMo/Evaluator) |
+| [NeMo Framework](https://docs.nvidia.com/nemo-framework/index.html) / [Megatron Core](https://docs.nvidia.com/megatron-core/developer-guide/latest/) | optional scale-up | pending exact-release and dependency review | [NeMo repository](https://github.com/NVIDIA/NeMo) |
+| [Material for MkDocs 9.7.7](https://squidfunk.github.io/mkdocs-material/) | GitHub Pages presentation layer | admitted, pinned build dependency | [MIT licence](https://github.com/squidfunk/mkdocs-material/blob/9.7.7/LICENSE) |
+| [NVIDIA NIM](https://docs.nvidia.com/nim/large-language-models/latest/introduction.html) | productised inference | excluded from strict OSS baseline | [NIM legal terms](https://docs.nvidia.com/nim/large-language-models/latest/resources/legal.html) |
+| [NeMo Microservices](https://docs.nvidia.com/nemo/microservices/latest/) | managed platform services | excluded from strict OSS baseline | exact product terms must be assessed separately |
+
+“Admitted candidate” means suitable for presentation and further technical evaluation; it is not blanket approval for every version, dependency, container, model, dataset, or commercial use.
+
+Open-weight models require a separate model-licence decision. Public GitHub code, public documentation, and downloadable weights are not automatically open source or permissible training data.
+
+This repository links to tools; it does not vendor or execute them. Any implementation belongs in a separate approved repository.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "OPEN_SOURCE_BASELINE.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:PUBLICATION_POLICY.md> a pc:KnowledgeDocument ;
+    pc:content """# Publication and Open-Source Policy
+
+## Purpose
+
+This repository is a documentation-only reference architecture and GitHub-native presentation. It may contain only material that can be lawfully published and reused for that purpose. It is not an implementation, POC execution, training, deployment, or customer-delivery repository.
+
+Open source reduces uncertainty but does not remove legal or security obligations. Publicly accessible material without a clear licence is not open source. An OSI-approved software licence does not by itself remove privacy, confidentiality, trademark, export-control, database-right, or contractual restrictions.
+
+## Default rule
+
+**Unclear origin, ownership, licence, confidentiality, or purpose means `DENY`.**
+
+Do not commit a source first and investigate later. Complete the review before the content enters Git history.
+
+## Allowed material
+
+- Original Markdown, Mermaid diagrams, and project-owned visuals created for this public repository by an authorised contributor.
+- Small synthetic pseudocode and non-operational configuration fragments created without confidential or restricted source material.
+- Links to open-source tools whose exact project, version, and licence are identified; linked software is not thereby incorporated.
+- Brief, necessary excerpts from openly licensed documentation, with attribution and reuse conditions recorded.
+- Public facts quoted or summarised within applicable limits and linked to their primary source.
+- Generated content only when the inputs, generator terms, output rights, and provenance are documented.
+
+## Prohibited material
+
+- Client, engagement, employer, partner, or internal company data.
+- Customer-project execution, deliverables, workspaces, or implementation repositories.
+- Confidential, restricted, pre-release, privileged, export-controlled, or contractually limited information.
+- Personal data that is not strictly necessary and explicitly approved for publication.
+- Credentials, tokens, private keys, certificates, connection strings, internal hosts, or production identifiers.
+- Source code, documents, screenshots, logs, prompts, outputs, model updates, embeddings, or benchmarks taken from customer environments.
+- Publicly visible repositories or webpages without an explicit compatible licence.
+- Third-party material whose notice, attribution, source-disclosure, copyleft, patent, or trademark obligations have not been assessed.
+- Model weights or datasets without a verified licence and documented training/use restrictions.
+- Any dataset, model weight, adapter, checkpoint, embedding index, training artefact, executable POC, production configuration, or vendored third-party source code, even if openly licensed. Those belong in a separate approved repository.
+- Real company or customer names in synthetic scenarios unless the reference is a necessary public fact.
+
+## Initial licence allowlist
+
+The initial low-complexity allowlist for software contributions is:
+
+- Apache-2.0
+- MIT
+- BSD-2-Clause
+- BSD-3-Clause
+
+CC0-1.0 and CC-BY-4.0 may be accepted for data or documentation after attribution review. Other licences, including copyleft licences, require a documented compatibility decision before use. “No licence”, custom terms, research-only terms, non-commercial terms, and source-available licences are not approved by default.
+
+The allowlist is a project policy, not a statement that other open-source licences are invalid.
+
+## Required provenance record
+
+Every external asset or excerpt incorporated into the repository must be recorded in `THIRD_PARTY_NOTICES.md` before merge with:
+
+- source name and canonical URL;
+- immutable commit, release, or dataset version;
+- licence and licence URL;
+- files or artefacts used;
+- intended project use;
+- modifications performed;
+- required notices or attribution;
+- reviewer and review date.
+
+## Publication gate
+
+Every pull request must satisfy all of these conditions:
+
+1. The contributor completed the pull-request publication checklist.
+2. The automated scanner found no known secret pattern or prohibited file type.
+3. The applicable publication review is recorded in the pull request: owner-authored changes receive a Codex review authorised by the repository owner, while external contributions receive repository-owner review.
+4. External content appears in `THIRD_PARTY_NOTICES.md`.
+5. Synthetic material is labelled synthetic and contains no real identifiers.
+6. Visuals include source and licence metadata or are original project assets.
+7. Generated content records its relevant inputs and review status.
+8. The recorded review confirms that the change does not imply official NVIDIA or customer endorsement.
+9. The recorded review confirms that the change remains documentation-only and contains no POC or customer-delivery artefact.
+
+For an owner-authored change initiated in Codex, the repository owner's instruction authorises Codex to inspect the complete diff, verify the checklist and primary-source evidence, record the result in the pull request, wait for required checks, and merge through the authenticated `ofunk-nvidia` GitHub connector. A separate GitHub self-approval is neither possible nor required. External contributions still require explicit `ofunk-nvidia` CODEOWNER approval. A legal, security, privacy, or licence uncertainty remains a stop condition and requires an appropriately qualified human decision.
+
+Automated scanning and Codex review are minimum controls. Passing them does not by itself prove that publication is safe.
+
+## External contributions
+
+Public visibility permits reading, forking, and proposing changes; it does not grant write or merge authority. External contributions enter only through pull requests from forks and require repository-owner approval as CODEOWNER. Owner-authored changes follow the Codex-managed publication workflow above; the CODEOWNERS assignment identifies ownership but does not create an impossible self-approval requirement. The default-branch ruleset must require pull requests and publication checks and must prevent direct pushes, force pushes, and deletion. Do not add a collaborator merely to avoid this workflow.
+
+## Incident response
+
+If prohibited content enters Git history:
+
+1. Stop publication and further distribution.
+2. Revoke exposed credentials immediately.
+3. Notify the repository owner and the relevant security or legal contact.
+4. Remove the content from the current tree and assess history rewriting.
+5. Treat forks, caches, Actions logs, releases, and downloaded copies as potentially exposed.
+6. Record the incident and improve the detection rule.
+
+## Review cadence
+
+Review this policy whenever the repository adds a new data source, model, licence, external action, publication channel, or customer-facing use case.
+
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "PUBLICATION_POLICY.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:README.md> a pc:KnowledgeDocument ;
+    pc:content """# Federated Consulting Knowledge Fabric
+
+## Authoritative local project operation (2026-10-17)
+
+The current project folder below `C:\\of\\srv` is authoritative. Development, checks and local delivery require neither Git nor a `.git` directory. This workspace is outside OneDrive; automatic cloud synchronization and OneDrive version history do not cover new changes. Independent backup and recovery have not been verified.
+
+Saved results and relevant local checks complete local work. Commits, branches, pushes, pull requests, remote parity, CI and cloud deployment are not general completion requirements. GitHub/GitLab accounts remain available; fetch, pull, push, PR/MR and publication require an explicit instruction. Publication retains its own confidentiality, licence, security and provider reviews.
+
+This operating rule supersedes earlier GitOps, GitHub-first, mandatory commit/push and hosting requirements in this project. Historical Git hashes, source URLs and release evidence remain provenance. Optional release tooling may retain fail-closed Git-bound publication checks; those checks are not a prerequisite for normal local development.
+
+[Overview](../../README.md) · [Architecture](../../docs/en/architecture.md) · [Deployment](../../docs/en/deployment.md) · [Workflow](../../docs/en/workflow.md) · [Toolchain](../../docs/en/toolchain.md) · [Governance](../../docs/en/governance.md) · [Deutsch](../../de/README.md)
+
+> Independent exploratory reference architecture. This is not an official NVIDIA product, legal opinion, customer implementation, or production approval.
+
+**Presentation site:** [ofunk-nvidia.github.io/Federated](https://ofunk-nvidia.github.io/Federated/)
+
+## The executive idea
+
+A strategy consultancy works across many confidential client engagements. Each engagement may contain valuable methods and experience, but contractual information barriers prevent client knowledge from becoming a shared corporate memory.
+
+This concept asks whether the consultancy can improve reusable analytical capabilities without centralising client documents or exposing one engagement to another.
+
+The answer is not “put all documents into one model.” The proposed pattern separates three layers:
+
+1. a common base model;
+2. a shared adapter trained only from explicitly reusable learning signals;
+3. private retrieval and adapters that remain inside each engagement boundary.
+
+```mermaid
+flowchart LR
+    P["Private engagement context"] --> L["Local learning"]
+    L --> G["Governed aggregation"]
+    G --> C["Reusable capability"]
+    P -. "never centralised" .-> X["No shared client memory"]
+```
+
+## Why it matters
+
+| Executive concern | Architectural response |
+|---|---|
+| Client confidentiality | Raw documents and private model components remain local |
+| Information barriers | Existing identities and permissions remain authoritative |
+| Reuse of experience | Only approved, abstracted learning signals enter aggregation |
+| Competition and copyright risk | Classification, minimum cohorts, privacy controls, leakage tests, and legal review |
+| Auditability | Decisions, training rounds, releases, and residual risks produce evidence |
+
+## Core proposition
+
+> A consultant may use knowledge within an authorised engagement. The consultancy may not automatically reuse that knowledge across engagements.
+
+Federated learning is therefore an enforcement and coordination mechanism, not a legal shortcut. [NVIDIA FLARE](https://nvflare.readthedocs.io/en/main/) is evaluated as the orchestration layer; local training, evaluation, privacy engineering, and release governance remain distinct responsibilities. The [toolchain reference](../../docs/en/toolchain.md#product-and-service-reference) explains the named platform and tool components and links to their official documentation.
+
+## What this repository contains
+
+- a reference architecture for separated private and reusable knowledge paths;
+- a workflow for a synthetic proof of concept in a separate private repository;
+- an open-source-oriented NVIDIA toolchain assessment;
+- governance, threat-model, and release-gate principles;
+- GitHub-renderable Markdown and Mermaid visuals.
+
+It contains no customer project, dataset, source repository, model weight, adapter, checkpoint, production configuration, or training run.
+
+## Decision path
+
+```mermaid
+flowchart TD
+    A["Business use case"] --> B{"Cross-engagement reuse allowed?"}
+    B -->|"No or unclear"| C["Private RAG or private adapter"]
+    B -->|"Explicitly yes"| D["Federated learning path"]
+    D --> E["Privacy and leakage gate"]
+    E -->|"Pass"| F["Common adapter candidate"]
+    E -->|"Fail"| C
+```
+
+## Recommended reading
+
+1. [Architecture](../../docs/en/architecture.md)
+2. [Deployment](../../docs/en/deployment.md)
+3. [Workflow](../../docs/en/workflow.md)
+4. [Toolchain](../../docs/en/toolchain.md)
+5. [Governance](../../docs/en/governance.md)
+
+Operational instructions are kept outside this executive narrative in [AGENTS.md](../../AGENTS.md), [PUBLICATION_POLICY.md](../../PUBLICATION_POLICY.md), and [CONTRIBUTING.md](../../CONTRIBUTING.md).
+
+## Current status
+
+Concept ready for executive and technical discussion. No claim of legal safety or production readiness is made. The next implementation step, if approved, is a synthetic three-site POC in a separate private repository.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "README.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:SECURITY.md> a pc:KnowledgeDocument ;
+    pc:content """# Repository security
+
+[Overview](../../README.md) · [Architecture](../../docs/en/architecture.md) · [Deployment](../../docs/en/deployment.md) · [Workflow](../../docs/en/workflow.md) · [Toolchain](../../docs/en/toolchain.md) · [Governance](../../docs/en/governance.md) · [Deutsch](../../de/SECURITY.md)
+
+## Supported content
+
+Only the current default branch and its generated GitHub Pages deployment are maintained. This is a documentation-only repository; it contains no supported production software or customer implementation.
+
+## Reporting a security concern
+
+Do not put credentials, personal data, confidential material, exploit details, or suspected customer information in a public issue, discussion, pull request, commit, or fork.
+
+Use GitHub private vulnerability reporting from the repository Security tab when it is enabled. If that channel is unavailable, contact the repository owner through an existing trusted private channel and disclose only the minimum information needed to establish a secure reporting route. Non-sensitive documentation errors may use a normal issue or pull request.
+
+## Contribution boundary
+
+- External contributors work from a fork and propose changes through a pull request.
+- No contributor receives direct write access merely to submit documentation.
+- The repository owner is CODEOWNER for all content and for the control files themselves.
+- Pull-request workflows use a read-only token, no repository secrets, and GitHub-hosted ephemeral runners.
+- Pages deployment runs only after trusted content reaches `main`.
+- Third-party actions are pinned to full immutable commit SHAs.
+- A passing automated gate never authorises merge or publication.
+
+## Required GitHub settings
+
+The repository owner maintains an active default-branch ruleset with pull requests required, at least one approval, CODEOWNER review, stale-approval dismissal, approval of the latest reviewable push, conversation resolution, the publication status check, deletion protection, force-push protection, and no routine bypass. Fork pull-request workflows require owner approval and receive read-only workflow permissions. Private vulnerability reporting and Dependabot alerts are enabled.
+
+These settings are enforcement controls. This file and `CODEOWNERS` document intent but do not replace the GitHub ruleset.
+
+## Security incident
+
+If prohibited information enters Git history, stop Pages publication, revoke any credential immediately, preserve minimal incident evidence, assess forks/caches/logs, remove the material from the current tree, decide whether coordinated history rewriting is necessary, and improve the gate before resuming publication.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "SECURITY.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:de%2FCONTRIBUTING.md> a pc:KnowledgeDocument ;
+    pc:content """# Mitwirken
+
+Beiträge sind willkommen, wenn sie [PUBLICATION_POLICY.md](../../PUBLICATION_POLICY.md) erfüllen.
+
+Externe Beitragende arbeiten aus einem Fork und reichen einen Pull Request ein. Für reine Dokumentationsbeiträge wird kein direkter Schreibzugriff angefragt oder vergeben. Sicherheitsrelevante Meldungen folgen [SECURITY.md](../../SECURITY.md) und dürfen niemals in ein öffentliches Issue oder einen Pull Request gelangen.
+
+Vor einem Pull Request:
+
+1. Nur Dokumentation, Mermaid, eigene Visuals oder kleine synthetische nicht operative Fragmente ergänzen.
+2. Open-Source-Werkzeuge mit kanonischem Link, Version und Lizenz referenzieren; ihren Code hier nicht übernehmen.
+3. Jedes übernommene externe Textfragment oder Asset in `THIRD_PARTY_NOTICES.md` dokumentieren.
+4. `python scripts/check_public_content.py` ausführen.
+5. Kunden-, Arbeitgeber-, Partner-, Personen-, Geheim- und Zugangsdaten ausschließen.
+6. Bestätigen, dass keine Datensätze, Modellartefakte, POC-Implementierung, Produktivkonfiguration oder Kundenprojektinhalte enthalten sind.
+7. Offenlegen, ob KI den Beitrag erzeugt hat und welche Inputs verwendet wurden.
+8. Einen kleinen Pull Request mit einem klaren Zweck einreichen.
+9. Nach Änderungen an Präsentationskonfiguration oder Navigation `requirements-pages.txt` installieren, `bash scripts/build_pages.sh` ausführen und beide Sprachpfade prüfen.
+10. Publication Check und das anwendbare Review abwarten: Externe Beiträge benötigen die CODEOWNER-Freigabe durch `ofunk-nvidia`; Owner-eigene Änderungen benötigen ein im Pull Request dokumentiertes Codex-Veröffentlichungsreview. Niemals um Umgehung des Default-Branch-Rulesets bitten.
+
+Bei einer in Codex initiierten Owner-eigenen Änderung autorisiert die Anweisung des Inhabers Codex dazu, das Review abzuschließen, die Belege im Pull Request zu dokumentieren, nach erfolgreichen Checks über den authentifizierten Connector `ofunk-nvidia` zu mergen und `main` sowie Pages zu verifizieren. Eine GitHub-Selbstfreigabe ist nicht erforderlich. Mit dem Beitrag wird bestätigt, dass die erforderlichen Rechte für eine Veröffentlichung unter der Repository-Lizenz vorliegen. Automatisierung oder Codex-Review klären keine erkannte rechtliche, sicherheits-, datenschutz- oder lizenzbezogene Unsicherheit; dafür ist eine Entscheidung durch eine entsprechend qualifizierte Person erforderlich.
+
+## Synchronität von Repository und Pages
+
+Das versionierte Markdown ist die einzige Source of Truth. GitHub Pages wird durch `.github/workflows/pages.yml` aus demselben Commit erzeugt; generierte Verzeichnisse werden weder bearbeitet noch committed. Ein fehlgeschlagener Pages-Build oder ein fehlgeschlagenes Deployment ist ein Veröffentlichungsfehler und muss behoben werden, bevor die öffentliche Site als aktuell gilt.
+
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "de/CONTRIBUTING.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:de%2FOPEN_SOURCE_BASELINE.md> a pc:KnowledgeDocument ;
+    pc:content """# Open-Source-Werkzeugbasis
+
+Dieses Register legt fest, welche Werkzeuge als Teil des Open-Source-Referenzstacks vorgestellt werden dürfen. Ein Produktname genügt nicht: Bei jeder Aktualisierung sind konkretes Repository, Release, Lizenzdatei, Notices, Abhängigkeiten, Container-Images und Modellbedingungen zu prüfen.
+
+| Kandidat | Rolle | Baseline-Status | Lizenznachweis |
+|---|---|---|---|
+| [NVIDIA FLARE](https://nvflare.readthedocs.io/en/main/) | föderierte Orchestrierung | zugelassener Kandidat | [Repository-Lizenz](https://github.com/NVIDIA/NVFlare/blob/main/LICENSE) |
+| [NeMo AutoModel](https://docs.nvidia.com/nemo/automodel/latest/) | lokales Fine-Tuning und PEFT | zugelassener Kandidat | [Repository-Lizenz](https://github.com/NVIDIA-NeMo/Automodel/blob/main/LICENSE) |
+| [NeMo Curator](https://docs.nvidia.com/nemo/curator/latest/) | lokale Kuratierung und Decontamination | Kandidat mit Pflichtprüfung der Abhängigkeiten | [Repository-Lizenz und enthaltene Notices](https://github.com/NVIDIA-NeMo/Curator/blob/main/LICENSE) |
+| [NeMo RL](https://docs.nvidia.com/nemo/rl/index.html) | optionales Preference-/RL-Post-Training | zugelassener späterer Kandidat | [Repository-Lizenz](https://github.com/NVIDIA-NeMo/RL/blob/main/LICENSE) |
+| [TensorRT-LLM](https://docs.nvidia.com/tensorrt-llm/) | optionale Inferenzoptimierung | zugelassener späterer Kandidat | [Repository-Lizenz](https://github.com/NVIDIA/TensorRT-LLM/blob/main/LICENSE) |
+| [NeMo Evaluator](https://docs.nvidia.com/nemo/evaluator) | Evaluationsrahmen | Prüfung der konkreten Release-Lizenz ausstehend | [Projekt-Repository](https://github.com/NVIDIA-NeMo/Evaluator) |
+| [NeMo Framework](https://docs.nvidia.com/nemo-framework/index.html) / [Megatron Core](https://docs.nvidia.com/megatron-core/developer-guide/latest/) | optionale Skalierung | Release- und Abhängigkeitsprüfung ausstehend | [NeMo-Repository](https://github.com/NVIDIA/NeMo) |
+| [Material for MkDocs 9.7.7](https://squidfunk.github.io/mkdocs-material/) | GitHub-Pages-Präsentationsschicht | zugelassene, fixierte Build-Abhängigkeit | [MIT-Lizenz](https://github.com/squidfunk/mkdocs-material/blob/9.7.7/LICENSE) |
+| [NVIDIA NIM](https://docs.nvidia.com/nim/large-language-models/latest/introduction.html) | produktisierte Inferenz | aus strikter OSS-Baseline ausgeschlossen | [NIM-Nutzungsbedingungen](https://docs.nvidia.com/nim/large-language-models/latest/resources/legal.html) |
+| [NeMo Microservices](https://docs.nvidia.com/nemo/microservices/latest/) | verwaltete Plattformdienste | aus strikter OSS-Baseline ausgeschlossen | konkrete Produktbedingungen separat prüfen |
+
+„Zugelassener Kandidat“ bedeutet Eignung für die Darstellung und weitere technische Prüfung, nicht pauschale Freigabe jeder Version, Abhängigkeit, jedes Containers, Modells, Datensatzes oder kommerziellen Einsatzes.
+
+Open-Weight-Modelle benötigen eine getrennte Modelllizenzentscheidung. Öffentlicher GitHub-Code, öffentliche Dokumentation und herunterladbare Gewichte sind nicht automatisch Open Source oder zulässige Trainingsdaten.
+
+Dieses Repository verlinkt Werkzeuge; es übernimmt und führt sie nicht aus. Jede Implementierung gehört in ein getrenntes freigegebenes Repository.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "de/OPEN_SOURCE_BASELINE.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:de%2FPUBLICATION_POLICY.md> a pc:KnowledgeDocument ;
+    pc:content """# Veröffentlichungs- und Open-Source-Policy
+
+## Zweck
+
+Dieses Repository ist eine reine Dokumentations-Referenzarchitektur und GitHub-native Präsentation. Es darf nur Material enthalten, das für diesen Zweck rechtmäßig veröffentlicht und weiterverwendet werden kann. Es ist kein Implementierungs-, POC-Ausführungs-, Trainings-, Deployment- oder Kundenprojekt-Repository.
+
+Open Source reduziert Unsicherheit, beseitigt aber keine rechtlichen oder sicherheitsbezogenen Pflichten. Öffentlich abrufbares Material ohne eindeutige Lizenz ist nicht Open Source. Auch eine OSI-anerkannte Softwarelizenz beseitigt nicht automatisch Datenschutz-, Geheimhaltungs-, Marken-, Exportkontroll-, Datenbank- oder Vertragspflichten.
+
+## Grundregel
+
+**Unklare Herkunft, Rechteinhaberschaft, Lizenz, Vertraulichkeit oder Zweckbindung bedeutet `DENY`.**
+
+Eine Quelle wird vor der Aufnahme geprüft. Eine nachträgliche Prüfung genügt nicht, weil der Inhalt dann bereits in der Git-Historie liegen kann.
+
+## Zulässiges Material
+
+- Eigene Markdown-Texte, Mermaid-Diagramme und projektinterne Visuals eines berechtigten Contributors.
+- Kleine synthetische Pseudocode- und nicht operative Konfigurationsfragmente ohne vertrauliche oder beschränkte Quellen.
+- Links auf Open-Source-Werkzeuge mit genauer Projekt-, Versions- und Lizenzangabe; die verlinkte Software wird dadurch nicht übernommen.
+- Kurze erforderliche Auszüge aus offen lizenzierter Dokumentation mit erfüllter Attribution.
+- Öffentliche Fakten mit Primärquelle und innerhalb zulässiger Zitat- und Nutzungsgrenzen.
+- Generierte Inhalte nur bei dokumentierten Inputs, Generatorbedingungen, Ausgaberechten und Provenienz.
+
+## Verbotenes Material
+
+- Kunden-, Mandats-, Arbeitgeber-, Partner- oder interne Unternehmensdaten.
+- Ausführung, Deliverables, Workspaces oder Implementierungs-Repositories von Kundenprojekten.
+- Vertrauliche, beschränkte, vorab veröffentlichte, privilegierte, exportkontrollierte oder vertraglich begrenzte Informationen.
+- Personenbezogene Daten ohne zwingende Erforderlichkeit und ausdrückliche Veröffentlichungsfreigabe.
+- Zugangsdaten, Tokens, private Schlüssel, Zertifikate, Connection Strings, interne Hosts oder produktive Identifikatoren.
+- Code, Dokumente, Screenshots, Logs, Prompts, Antworten, Modellupdates, Embeddings oder Benchmarks aus Kundenumgebungen.
+- Öffentlich sichtbare Repositories oder Webseiten ohne ausdrückliche kompatible Lizenz.
+- Drittmaterial, dessen Notice-, Attribution-, Quelloffenlegungs-, Copyleft-, Patent- oder Markenpflichten nicht bewertet wurden.
+- Modellgewichte oder Datensätze ohne verifizierte Lizenz und dokumentierte Nutzungsbeschränkungen.
+- Sämtliche Datensätze, Modellgewichte, Adapter, Checkpoints, Embedding-Indizes, Trainingsartefakte, ausführbaren POCs, Produktivkonfigurationen oder übernommenen Drittquellcodes – auch bei offener Lizenz. Sie gehören in ein getrenntes freigegebenes Repository.
+- Reale Unternehmens- oder Kundennamen in synthetischen Szenarien, sofern sie nicht als notwendige öffentliche Tatsache dienen.
+
+## Anfängliche Lizenz-Allowlist
+
+Für Software gilt zunächst diese bewusst enge Allowlist:
+
+- Apache-2.0
+- MIT
+- BSD-2-Clause
+- BSD-3-Clause
+
+CC0-1.0 und CC-BY-4.0 können nach Attributionsprüfung für Daten oder Dokumentation zugelassen werden. Andere Lizenzen, einschließlich Copyleft-Lizenzen, benötigen vor Nutzung eine dokumentierte Kompatibilitätsentscheidung. „Keine Lizenz“, individuelle Bedingungen, Research-only, Non-commercial und Source-available sind standardmäßig nicht zugelassen.
+
+Die Allowlist ist eine Projektrichtlinie und keine Aussage, andere Open-Source-Lizenzen seien ungültig.
+
+## Pflichtangaben zur Provenienz
+
+Jedes übernommene externe Asset oder Textfragment muss vor dem Merge in `THIRD_PARTY_NOTICES.md` stehen:
+
+- Name und kanonische URL;
+- unveränderlicher Commit, Release oder Datensatzstand;
+- Lizenz und Lizenz-URL;
+- verwendete Dateien oder Artefakte;
+- vorgesehene Verwendung;
+- vorgenommene Änderungen;
+- erforderliche Notices oder Attribution;
+- Reviewer und Prüfdatum.
+
+## Publication Gate
+
+Jeder Pull Request muss alle Bedingungen erfüllen:
+
+1. Der Contributor hat die Veröffentlichungscheckliste ausgefüllt.
+2. Der automatische Scan findet keine bekannten Secrets oder gesperrten Dateitypen.
+3. Das anwendbare Veröffentlichungsreview ist im Pull Request dokumentiert: Owner-eigene Änderungen erhalten ein vom Repository-Inhaber autorisiertes Codex-Review, externe Beiträge ein Review durch den Repository-Inhaber.
+4. Externe Inhalte sind in `THIRD_PARTY_NOTICES.md` dokumentiert.
+5. Synthetische Inhalte sind gekennzeichnet und enthalten keine realen Identifikatoren.
+6. Visuals besitzen Quellen- und Lizenzangaben oder wurden für das Projekt neu erstellt.
+7. Generierte Inhalte dokumentieren relevante Inputs und Reviewstatus.
+8. Das dokumentierte Review bestätigt, dass keine offizielle Unterstützung durch NVIDIA oder einen Kunden suggeriert wird.
+9. Das dokumentierte Review bestätigt, dass die Änderung dokumentationsbezogen bleibt und kein POC- oder Kundenprojekt-Artefakt enthält.
+
+Bei einer in Codex initiierten Owner-eigenen Änderung autorisiert die Anweisung des Repository-Inhabers Codex dazu, den vollständigen Diff zu prüfen, Checkliste und Primärquellenbelege zu verifizieren, das Ergebnis im Pull Request zu dokumentieren, die erforderlichen Checks abzuwarten und über den authentifizierten GitHub-Connector `ofunk-nvidia` zu mergen. Eine separate GitHub-Selbstfreigabe ist weder möglich noch erforderlich. Externe Beiträge benötigen weiterhin die ausdrückliche CODEOWNER-Freigabe durch `ofunk-nvidia`. Rechtliche, sicherheits-, datenschutz- oder lizenzbezogene Unsicherheit bleibt eine Stoppbedingung und benötigt eine Entscheidung durch eine entsprechend qualifizierte Person.
+
+Automatische Scans und das Codex-Review sind Mindestkontrollen. Ihr Bestehen allein beweist nicht, dass eine Veröffentlichung sicher oder rechtlich zulässig ist.
+
+## Externe Beiträge
+
+Öffentliche Sichtbarkeit erlaubt Lesen, Forken und das Vorschlagen von Änderungen; sie erteilt keine Schreib- oder Merge-Berechtigung. Externe Beiträge gelangen ausschließlich über Pull Requests aus Forks hinein und benötigen die Freigabe des Repository-Inhabers als CODEOWNER. Owner-eigene Änderungen folgen dem oben beschriebenen Codex-gesteuerten Veröffentlichungsworkflow; die CODEOWNERS-Zuordnung kennzeichnet die Verantwortung, erzeugt aber keine technisch unmögliche Selbstfreigabe. Das Default-Branch-Ruleset muss Pull Requests und Publication Checks verlangen sowie direkte Pushes, Force Pushes und Löschung verhindern. Ein Contributor wird nicht als Collaborator hinzugefügt, nur um diesen Ablauf zu umgehen.
+
+## Reaktion auf einen Vorfall
+
+Falls gesperrter Inhalt in die Git-Historie gelangt:
+
+1. Veröffentlichung und weitere Verteilung stoppen.
+2. Betroffene Zugangsdaten sofort widerrufen.
+3. Repository Owner und zuständige Security-/Legal-Stelle informieren.
+4. Inhalt aus dem aktuellen Stand entfernen und History Rewrite bewerten.
+5. Forks, Caches, Actions Logs, Releases und Downloads als potenziell offengelegt behandeln.
+6. Vorfall dokumentieren und Erkennungsregel verbessern.
+
+## Überprüfung
+
+Diese Policy wird bei jeder neuen Datenquelle, jedem Modell, jeder Lizenz, externen Action, Veröffentlichungsform oder kundenbezogenen Nutzung überprüft.
+
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "de/PUBLICATION_POLICY.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:de%2FREADME.md> a pc:KnowledgeDocument ;
+    pc:content """# Föderierte Wissensarchitektur für Strategieberatung
+
+## Verbindlicher lokaler Projektbetrieb (17.10.2026)
+
+Der aktuelle Projektordner unter `C:\\of\\srv` ist der maßgebliche Arbeitsstand. Entwicklung, Prüfung und lokale Bereitstellung benötigen weder Git noch ein `.git`-Verzeichnis. Der Projektstamm liegt außerhalb von OneDrive; automatische Cloud-Synchronisierung und OneDrive-Dateiversionen sind für neue Änderungen nicht eingerichtet. Eine unabhängige Sicherung und Wiederherstellbarkeit sind noch nicht nachgewiesen.
+
+Gespeicherte Ergebnisse und passende lokale Prüfungen schließen lokale Arbeit vollständig ab. Commit, Branch, Push, Pull Request, Remote-Parität, CI und Cloud-Deployment sind keine allgemeine Abschlussbedingung. GitHub/GitLab-Zugänge bleiben benutzerbezogen erhalten; Fetch, Pull, Push, PR/MR und Veröffentlichung erfolgen ausschließlich auf ausdrücklichen Auftrag. Bei einer beauftragten Veröffentlichung gelten zusätzlich die jeweiligen Sicherheits-, Fach-, Lizenz- und Providerprüfungen.
+
+Diese Betriebsregel ersetzt frühere GitOps-, GitHub-first-, Commit-/Push- und obligatorische Hosting-Vorgaben in diesem Projekt. Historische Git-Hashes, Quellen-URLs und befristete Release-Nachweise bleiben Herkunftsnachweise; sie sind keine Voraussetzung für normale lokale Entwicklung. Fachliche und rechtliche Freigaben bleiben erhalten. Vorhandene Release-/Cloudwerkzeuge sind optionale Veröffentlichungspfade; ihre Git-gebundenen Sicherheitsprüfungen dürfen nicht als lokale Entwicklungsfreigabe umgangen werden.
+
+[Überblick](../../README.md) · Architektur (historical local source: `../docs/de/architecture.md`) · Deployment (historical local source: `../docs/de/deployment.md`) · Workflow (historical local source: `../docs/de/workflow.md`) · Toolchain (historical local source: `../docs/de/toolchain.md`) · Governance (historical local source: `../docs/de/governance.md`) · [English](../README.md)
+
+> Unabhängige explorative Referenzarchitektur. Kein offizielles NVIDIA-Produkt, keine Rechtsberatung, keine Kundenimplementierung und keine Produktionsfreigabe.
+
+**Präsentations-Site:** [ofunk-nvidia.github.io/Federated](https://ofunk-nvidia.github.io/Federated/)
+
+## Die Idee für Executives
+
+Eine Strategieberatung arbeitet gleichzeitig in zahlreichen vertraulichen Kundenmandaten. Jedes Mandat enthält wertvolle Methoden und Erfahrungen. Vertragliche Informationsbarrieren verhindern jedoch, dass Kundenwissen automatisch zu einem gemeinsamen Unternehmensgedächtnis wird.
+
+Das Konzept untersucht, ob wiederverwendbare analytische Fähigkeiten verbessert werden können, ohne Kundendokumente zu zentralisieren oder ein Mandat für ein anderes sichtbar zu machen.
+
+Die Lösung ist nicht „alle Dokumente in ein Modell laden“. Der Ansatz trennt drei Ebenen:
+
+1. ein gemeinsames Basismodell;
+2. einen gemeinsamen Adapter, der nur aus ausdrücklich wiederverwendbaren Lernsignalen entsteht;
+3. privates Retrieval und private Adapter innerhalb der jeweiligen Mandatsgrenze.
+
+```mermaid
+flowchart LR
+    P["Privater Mandatskontext"] --> L["Lokales Lernen"]
+    L --> G["Kontrollierte Aggregation"]
+    G --> C["Wiederverwendbare Fähigkeit"]
+    P -. "niemals zentralisiert" .-> X["Kein gemeinsames Kundengedächtnis"]
+```
+
+## Warum das relevant ist
+
+| Executive-Frage | Antwort der Architektur |
+|---|---|
+| Kundenvertraulichkeit | Rohdokumente und private Modellkomponenten bleiben lokal |
+| Chinese Walls | Bestehende Identitäten und Berechtigungen bleiben maßgeblich |
+| Wiederverwendung von Erfahrung | Nur freigegebene, abstrahierte Lernsignale werden aggregiert |
+| Kartell- und Urheberrechtsrisiken | Klassifikation, Mindestkohorten, Privacy Controls, Leakage-Tests und Legal Review |
+| Auditierbarkeit | Entscheidungen, Trainingsrunden, Releases und Restrisiken erzeugen Evidenz |
+
+## Kernthese
+
+> Ein Berater darf Wissen innerhalb eines freigegebenen Mandats nutzen. Die Beratung darf dieses Wissen nicht automatisch mandatsübergreifend wiederverwenden.
+
+Federated Learning ist damit ein Mechanismus für Koordination und technische Durchsetzung, keine juristische Abkürzung. [NVIDIA FLARE](https://nvflare.readthedocs.io/en/main/) wird als Orchestrierungsschicht bewertet; lokales Training, Evaluation, Privacy Engineering und Release Governance bleiben getrennte Verantwortlichkeiten. Die Produkt- und Dienstreferenz (historical local source: `../docs/de/toolchain.md#produkt-und-dienstreferenz`) erklärt die genannten Plattform- und Werkzeugkomponenten und verweist auf ihre offizielle Dokumentation.
+
+## Inhalt dieses Repositories
+
+- Referenzarchitektur für getrennte private und wiederverwendbare Wissenspfade;
+- Workflow für einen synthetischen POC in einem getrennten privaten Repository;
+- Open-Source-orientierte Bewertung der NVIDIA-Toolchain;
+- Governance-, Threat-Model- und Release-Gate-Prinzipien;
+- GitHub-renderbares Markdown und Mermaid-Visuals.
+
+Nicht enthalten sind Kundenprojekte, Datensätze, Quell-Repositories, Modellgewichte, Adapter, Checkpoints, Produktivkonfigurationen oder Trainingsläufe.
+
+## Entscheidungspfad
+
+```mermaid
+flowchart TD
+    A["Geschäftlicher Anwendungsfall"] --> B{"Mandatsübergreifende Nutzung erlaubt?"}
+    B -->|"Nein oder unklar"| C["Privates RAG oder privater Adapter"]
+    B -->|"Ausdrücklich ja"| D["Föderierter Lernpfad"]
+    D --> E["Privacy- und Leakage-Gate"]
+    E -->|"Bestanden"| F["Kandidat für gemeinsamen Adapter"]
+    E -->|"Nicht bestanden"| C
+```
+
+## Empfohlene Navigation
+
+1. Architektur (historical local source: `../docs/de/architecture.md`)
+2. Deployment (historical local source: `../docs/de/deployment.md`)
+3. Workflow (historical local source: `../docs/de/workflow.md`)
+4. Toolchain (historical local source: `../docs/de/toolchain.md`)
+5. Governance (historical local source: `../docs/de/governance.md`)
+
+## Status
+
+Das Konzept ist für Executive- und technische Gespräche vorbereitet. Es enthält keine Aussage über rechtliche Sicherheit oder Produktionsreife. Der nächste mögliche Umsetzungsschritt ist ein synthetischer Drei-Site-POC in einem getrennten privaten Repository.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "de/README.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:de%2FSECURITY.md> a pc:KnowledgeDocument ;
+    pc:content """# Repository-Sicherheit
+
+[Überblick](../../README.md) · Architektur (historical local source: `../docs/de/architecture.md`) · Deployment (historical local source: `../docs/de/deployment.md`) · Workflow (historical local source: `../docs/de/workflow.md`) · Toolchain (historical local source: `../docs/de/toolchain.md`) · Governance (historical local source: `../docs/de/governance.md`) · English (historical local source: `../SECURITY.md`)
+
+## Unterstützte Inhalte
+
+Unterstützt werden ausschließlich der aktuelle Default Branch und das daraus erzeugte GitHub-Pages-Deployment. Dies ist ein reines Dokumentations-Repository; es enthält keine unterstützte Produktivsoftware oder Kundenimplementierung.
+
+## Meldung eines Sicherheitsproblems
+
+Credentials, personenbezogene Daten, vertrauliches Material, Exploit-Details oder vermutete Kundeninformationen gehören niemals in ein öffentliches Issue, eine Discussion, einen Pull Request, Commit oder Fork.
+
+Wenn aktiviert, ist GitHubs Private Vulnerability Reporting im Security-Tab zu verwenden. Ist dieser Kanal nicht verfügbar, wird der Repository-Inhaber über einen bestehenden vertrauenswürdigen privaten Kanal kontaktiert; zunächst werden nur die minimal nötigen Informationen zur Einrichtung eines sicheren Meldewegs offengelegt. Nicht sensitive Dokumentationsfehler dürfen als normales Issue oder Pull Request gemeldet werden.
+
+## Beitragsgrenze
+
+- Externe Beitragende arbeiten aus einem Fork und schlagen Änderungen über einen Pull Request vor.
+- Für einen Dokumentationsbeitrag wird kein direkter Schreibzugriff vergeben.
+- Der Repository-Inhaber ist CODEOWNER für sämtliche Inhalte und die Kontrolldateien selbst.
+- Pull-Request-Workflows nutzen ein Read-only-Token, keine Repository Secrets und ephemere GitHub-hosted Runner.
+- Pages wird erst deployt, nachdem vertrauenswürdiger Inhalt `main` erreicht hat.
+- Drittanbieter-Actions sind auf vollständige unveränderliche Commit-SHAs fixiert.
+- Ein bestandenes automatisches Gate autorisiert weder Merge noch Veröffentlichung.
+
+## Erforderliche GitHub-Einstellungen
+
+Der Repository-Inhaber pflegt ein aktives Ruleset für den Default Branch mit Pflicht-Pull-Requests, mindestens einer Freigabe, CODEOWNER-Review, Verwerfen veralteter Freigaben, Freigabe des letzten prüfbaren Pushes, Auflösung von Conversations, Publication-Statuscheck, Lösch- und Force-Push-Schutz sowie ohne regulären Bypass. Workflows aus Fork-Pull-Requests benötigen Inhaberfreigabe und erhalten Read-only-Berechtigungen. Private Vulnerability Reporting und Dependabot Alerts sind aktiviert.
+
+Diese Einstellungen sind die Enforcement-Kontrollen. Diese Datei und `CODEOWNERS` dokumentieren das Ziel, ersetzen aber kein GitHub-Ruleset.
+
+## Sicherheitsvorfall
+
+Gelangen unzulässige Informationen in die Git-Historie, werden Pages und weitere Veröffentlichung gestoppt, Credentials sofort widerrufen, minimale Incident-Evidenz gesichert, Forks/Caches/Logs bewertet, das Material aus dem aktuellen Tree entfernt, ein koordiniertes History-Rewrite geprüft und das Gate vor Wiederaufnahme verbessert.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "de/SECURITY.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:de%2FTHIRD_PARTY_NOTICES.md> a pc:KnowledgeDocument ;
+    pc:content """# Drittanbieterhinweise und freigegebene Quellen
+
+Dieses Repository enthält keinen Drittanbieter-Datensatz, keine Modellgewichte, Adapter, kopierten Visuals oder Dokumentationsauszüge. Der Präsentations-Build lädt die unten aufgeführten fixierten Open-Source-Abhängigkeiten; sie werden nicht in das Repository übernommen.
+
+Jedes externe Textfragment oder Asset wird eingetragen, bevor sein Inhalt in das Repository gelangt:
+
+| Quelle | Unveränderliche Version | Lizenz | Dateien oder Verwendung | Änderungen | Erforderlicher Hinweis | Reviewer | Prüfdatum |
+|---|---|---|---|---|---|---|---|
+| [Material for MkDocs](https://github.com/squidfunk/mkdocs-material) | 9.7.7 | MIT | erzeugte GitHub-Pages-Site | nur Konfiguration; keine Quellcodeänderung | Upstream-Lizenz in der Abhängigkeitsdistribution beibehalten | Repository-Maintainer | 2026-09-13 |
+| [GitHub Pages Actions](https://github.com/actions/deploy-pages) | in `.github/workflows/pages.yml` fixierte Action-Commit-SHAs | MIT | CI-Build und Deployment | nur Workflow-Konfiguration | Upstream-Lizenzen in den Action-Distributionen beibehalten | Repository-Maintainer | 2026-09-13 |
+
+Links in erläuternder Dokumentation bedeuten nicht automatisch, dass verlinkte Inhalte übernommen, als Abhängigkeit freigegeben oder als Trainingsdaten zugelassen sind.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "de/THIRD_PARTY_NOTICES.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fde%2Farchitecture.md> a pc:KnowledgeDocument ;
+    pc:content """# Architektur
+
+[Überblick](../../de/README.md) · Architektur (historical local source: `architecture.md`) · Deployment (historical local source: `deployment.md`) · Workflow (historical local source: `workflow.md`) · Toolchain (historical local source: `toolchain.md`) · Governance (historical local source: `governance.md`) · English (historical local source: `../en/architecture.md`)
+
+## Entwurfsziel
+
+Jede Mandatsgrenze bleibt erhalten, während ausschließlich eine separat freigegebene gemeinsame Fähigkeit entsteht. [SharePoint](https://learn.microsoft.com/en-us/sharepoint/introduction), [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra) und [Microsoft Purview Information Barriers](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint) bleiben für Dokumentenzugriffe maßgeblich. [NVIDIA FLARE](https://nvflare.readthedocs.io/en/main/) steuert, welche lokalen Lernupdates in die Aggregation gelangen dürfen. Rollen, Grenzen und weitere offizielle Dokumentation stehen in der Produkt- und Dienstreferenz (historical local source: `toolchain.md#produkt-und-dienstreferenz`).
+
+```mermaid
+flowchart TB
+    CP["Föderierte Control Plane"]
+    A["Mandat A\\nIdentität, Daten, private AI"]
+    B["Mandat B\\nIdentität, Daten, private AI"]
+    C["Mandat C\\nIdentität, Daten, private AI"]
+    GA["Kandidat für gemeinsamen Adapter"]
+    A -->|"freigegebenes geschütztes Update"| CP
+    B -->|"freigegebenes geschütztes Update"| CP
+    C -->|"freigegebenes geschütztes Update"| CP
+    CP -->|"Kohortenaggregation"| GA
+```
+
+## Wissensebenen
+
+| Ebene | Zweck | Ort | Übertragbar? |
+|---|---|---|---:|
+| Basismodell | allgemeine Sprach- und Reasoning-Fähigkeit | identische Bereitstellung je Site | nur Version |
+| Privates RAG | aktuelle Mandatsfakten und Evidenz | Mandatsgrenze | nein |
+| Privater Adapter | mandatsspezifisches Verhalten, sofern begründet | Mandatsgrenze | nein |
+| Föderierter Adapter | ausdrücklich wiederverwendbare abstrakte Fähigkeit | lokales Training, geschützte Aggregation | nur über Release-Pfad |
+| Freigegebener gemeinsamer Adapter | geprüfte gemeinsame Fähigkeit | autorisierte Sites | ja, nach Gate |
+
+## Physische Bereitstellung: zentral gehostete, getrennte Mandatszellen
+
+Dieser Use Case nimmt an, dass die autorisierte Quellenlandschaft zentral im Microsoft-365-Tenant der Strategieberatung liegt. Kunden sind weder getrennte Identity Provider noch FLARE-Sites. Jedes Mandat erhält innerhalb der von der Beratung kontrollierten Cloud eine eigene isolierte Runtime, Workload Identity, Speicher, Schlüssel, Logs und einen FLARE-Client. Der zentrale FLARE-Dienst koordiniert Jobs und aggregiert freigegebene Updates; er erhält weder SharePoint-Dokumente noch Retrieval-Indizes.
+
+```mermaid
+flowchart TB
+    subgraph E1["Cloud-Zelle Mandat A"]
+        S1["SharePoint A"] --> W1["Entra-begrenzter Worker A"]
+    end
+    subgraph E2["Cloud-Zelle Mandat B"]
+        S2["SharePoint B"] --> W2["Entra-begrenzter Worker B"]
+    end
+    subgraph E3["Cloud-Zelle Mandat C"]
+        S3["SharePoint C"] --> W3["Entra-begrenzter Worker C"]
+    end
+    W1 -->|"geschütztes Update"| CP["Zentraler FLARE-Dienst"]
+    W2 -->|"geschütztes Update"| CP
+    W3 -->|"geschütztes Update"| CP
+    CP --> CA["Release-geprüfter gemeinsamer Adapter"]
+```
+
+Eine Mandatszelle ist eine Sicherheitsgrenze und nicht nur ein logisches Tenant-Label. Getrennte Subscriptions oder Resource Groups sind nützliche Betriebscontainer; die Isolation muss letztlich durch Identitäts-, Netzwerk-, Kryptografie-, Speicher- und Policy-Kontrollen erzwungen werden.
+
+## Microsoft-365-Datenzugriffsebene
+
+| Ebene | Referenzkontrolle | Wichtige Begrenzung |
+|---|---|---|
+| Entra ID | eine dedizierte Anwendung oder Workload Identity je Mandat; Zertifikat oder föderierte Credential; kein Shared Secret im Code | Identitätstrennung allein gewährt oder entzieht keine SharePoint-Rechte |
+| Microsoft Graph | read-only `Sites.Selected` oder, wo praktikabel, der engere Selected-Scope für Liste/Datei; ausdrückliche Zuweisung zur Mandatsressource | tenantweites `Sites.Read.All` liegt außerhalb dieses Entwurfs |
+| SharePoint | bestehende Site-, Bibliotheks- und Item-Berechtigungen sowie Aufbewahrungs- und Sensitivity-Metadaten bleiben maßgeblich | der Ingestion-Worker darf Zugriff nie erweitern oder ein Schatten-Berechtigungsmodell schaffen |
+| Purview Information Barriers | Site und menschliches Team dem Mandatssegment zuordnen und Audit-Evidenz aufbewahren | App-only-Zugriff separat prüfen; Microsoft dokumentiert einen optionalen App-Bypass, daher ist IB allein keine Applikationsgrenze |
+| Lokale Verarbeitung | kurzlebiges verschlüsseltes Staging, Klassifikation, Retrieval sowie private und föderierbare Anpassung innerhalb der Zelle | Rohdokumente, Chunks, Embeddings, Prompts und private Adapter gelangen nicht in den FLARE-Kanal |
+
+Microsoft dokumentiert, dass Selected Permissions sowohl Entra Consent als auch eine ausdrückliche Zuweisung zur ausgewählten SharePoint-Ressource erfordern. Ebenso dokumentiert Microsoft das Verhalten von Explicit-Information-Barrier-Sites und die besondere Behandlung von App-only-Zugriff. Siehe [Selected Permissions](https://learn.microsoft.com/en-us/graph/permissions-selected-overview) und [Information Barriers mit SharePoint](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint).
+
+## Netzwerk- und Federation-Ebene
+
+Dieser Referenzentwurf ist Hub-and-Spoke und nicht Peer-to-Peer. FLARE-Clients verbinden sich mit dem zentralen Server; direkte Ad-hoc-Verbindungen zwischen Clients bleiben deaktiviert. NVIDIA dokumentiert serververbundene Client Cells als Backbone-Topologie und direkte Ad-hoc-Verbindungen als optionale, standardmäßig deaktivierte Funktion. Siehe [FLARE Communication Configuration](https://nvflare.readthedocs.io/en/main/user_guide/admin_guide/configurations/communication_configuration.html).
+
+| Zone | Zulässiger Datenfluss | Standardmäßig verweigert |
+|---|---|---|
+| Mandatszelle zu Microsoft 365 | authentifizierte Leseaufrufe auf die zugewiesenen Graph-/SharePoint-Ressourcen | andere Sites, tenantweite Auflistung, anonymer Download |
+| Mandatszelle zu FLARE | ausgehende authentifizierte und verschlüsselte Session zu festen zentralen Endpunkten | eingehende Administration vom Aggregator und Client-zu-Client-Routen |
+| FLARE-Aggregationszone | freigegebene Jobpakete, geschützte Updates, aggregierte Metriken und signierte Release-Kandidaten | SharePoint-Tokens, Rohinhalte, Retrieval Stores und Offenlegung einzelner Clients |
+| Betriebsebene | Health-, Versions-, Policy-Entscheidungs- und Audit-Events mit inhaltsfreien Feldern | Prompts, Dateinamen, Codenamen, Dokumenttext und nach Möglichkeit Kunden-Identifier |
+
+Private Konnektivität, ein kontrollierter Egress Proxy oder eng zugelassene öffentliche Endpunkte können die Route passend zur gewählten Cloud umsetzen. Konkrete Endpunkte, Ports, DNS, Zertifikatslebenszyklus, Update-Schutz und Recovery-Verhalten sind POC-Entscheidungen und vor dem Deployment per Threat Model zu prüfen.
+
+## Audit-Evidenz je Trainingsrunde
+
+- unveränderliche Identitäten von Job, Basismodell, Adapterschema, Sites und Freigebenden;
+- Hashes und Signaturen für Code, Konfiguration, Container-Images und freigegebenen Adapter;
+- lokaler Nachweis von Quellenklassifikation und Zugriffsentscheidung ohne Export des Quellinhalts;
+- zentraler Nachweis von Kohortenschwelle, Privacy-Parametern, Aggregation, Tests und Release-Entscheidung;
+- über nicht kundensensitive Run-IDs korrelierte Entra-, SharePoint-/Purview-, Netzwerk-, FLARE- und Artefakt-Registry-Logs;
+- Aufbewahrungs-, Widerrufs-, Incident- und Reproduzierbarkeitsnachweise.
+
+## Vertrauensgrenzen
+
+- eine Workload Identity und Runtime pro Mandat;
+- keine zentrale Identität mit breitem Zugriff auf alle Mandats-Sites;
+- getrennte Speicher für private und föderierbare Beispiele;
+- Allowlist für Jobs und Adapterparameter;
+- Zielzustand ohne Klartextzugriff auf individuelle Updates;
+- Mindestkohorte, Clipping, Privacy Controls, Anomalieerkennung und signierte Releases;
+- möglichst inhaltsfreie zentrale Telemetrie.
+
+## Fehlermodell
+
+Die Architektur nimmt an, dass Client, Job, Aggregator, Administrator oder Modell ausfallen oder kompromittiert werden können. Die Kontrollen sind geschichtet, weil Verschlüsselung, Differential Privacy, Informationsbarrieren und Verträge unterschiedliche Problemteile adressieren.
+
+## Offene Architekturentscheidung
+
+Die zentrale Frage ist nicht, ob Federation technisch möglich ist. Entscheidend ist, welches Lernobjekt abstrakt, autorisiert, nützlich und leakage-resistent genug ist, um eine Mandatsgrenze zu überschreiten.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "docs/de/architecture.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fde%2Fdeployment.md> a pc:KnowledgeDocument ;
+    pc:content """# Deployment-Design
+
+[Überblick](../../de/README.md) · Architektur (historical local source: `architecture.md`) · Deployment (historical local source: `deployment.md`) · Workflow (historical local source: `workflow.md`) · Toolchain (historical local source: `toolchain.md`) · Governance (historical local source: `governance.md`) · English (historical local source: `../en/deployment.md`)
+
+## Status und Umfang
+
+Dies ist ein prüfbarer Low-Level-Referenzentwurf und keine Produktivkonfiguration. Er übersetzt die logische Architektur in konkrete Komponenten-, Identitäts-, Netzwerk-, Sizing-, Betriebs- und Evidenzentscheidungen für einen synthetischen POC mit drei Zellen und einen möglichen Produktivdienst mit zwanzig Zellen. Exakte SKUs, Regionen, Endpunkte und FLARE-Einstellungen benötigen Benchmarks und formale Freigabe in einem getrennten privaten Implementierungs-Repository.
+
+## Empfohlene Azure-Topologie
+
+```mermaid
+flowchart TB
+    M365["Microsoft 365\\nSharePoint + Purview"]
+    subgraph S["Mandats-Spoke"]
+        ID["Dedizierte Entra-Identität"]
+        RT["Isolierte AKS- oder GPU-VM-Runtime"]
+        LS["Verschlüsselte lokale Speicher"]
+        ID --> RT --> LS
+    end
+    subgraph H["Plattform-Hub"]
+        FL["FLARE-Server"]
+        AR["Private Image- und Modell-Registry"]
+        AU["Zentraler Audit-Speicher"]
+    end
+    M365 -->|"Graph Read, Selected Scope"| RT
+    RT -->|"ausgehendes geschütztes Update"| FL
+    AR -->|"signiertes freigegebenes Artefakt"| RT
+    FL --> AU
+```
+
+Dies ist eine zentral betriebene Unternehmensumgebung: Die Strategieberatung besitzt den [Microsoft-365](https://learn.microsoft.com/en-us/microsoft-365/)-Tenant, den [Microsoft-Entra-ID](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra)-Tenant und die [Microsoft-Azure](https://learn.microsoft.com/en-us/azure/)-Plattform. Kunden stellen keine Identity Federation bereit und sind keine [NVIDIA-FLARE](https://nvflare.readthedocs.io/en/main/)-Teilnehmer. Ihre Mandatsinhalte werden zentral gehalten, dürfen aber zwischen Mandatsteams nicht geteilt werden.
+
+Für den zentralen Dienst wird eine eigene Plattform-Subscription und für jede Mandatszelle ein dediziertes Spoke-VNet innerhalb der von der Beratung kontrollierten Azure-Landschaft verwendet. Alle Workload Identities gehören zum Entra-Tenant der Beratung, erhalten aber jeweils unabhängig nur Zugriff auf ihre ausgewählte SharePoint-Ressource. Im synthetischen POC kann ein Cluster des [Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) drei stark getrennte Namespaces aufnehmen, weil Kundenmaterial ausgeschlossen ist. Für produktive Mandatsdaten ist ein dedizierter AKS-Cluster oder eine gehärtete GPU-VM beziehungsweise VM Scale Set je Mandats-Spoke das Referenzziel; Namespace-Isolation allein ist keine Informationsbarriere.
+
+Der zentrale FLARE-Endpunkt wird privat über einen internen Load Balancer und bei subscriptionsübergreifender Konnektivität gegebenenfalls über einen [Azure Private Link Service](https://learn.microsoft.com/en-us/azure/private-link/private-link-service-overview) bereitgestellt. Peering ist nur zulässig, wenn Routingtabellen und Netzwerksicherheitsregeln Spoke-zu-Spoke-Pfade verhindern. Das öffentliche Dokumentations-Repository deployt diese Infrastruktur niemals. Kurzerklärungen und offizielle Quellen stehen in der Produkt- und Dienstreferenz (historical local source: `toolchain.md#produkt-und-dienstreferenz`).
+
+## Komponentenzuordnung
+
+| Grenze | Komponente | Verantwortung | Datenklasse |
+|---|---|---|---|
+| Microsoft 365 | SharePoint Online | maßgebliche Dokumente, ACLs, Versionen und Aufbewahrung | Mandatsinhalt |
+| Microsoft 365 | Entra ID | Workload Identity und Tokenausstellung | Identitätsmetadaten |
+| Microsoft 365 | Purview Information Barriers | menschliche Kollaborationsgrenze und Audit-Events | Segmentmetadaten |
+| Mandats-Spoke | AKS-Workload oder gehärtete GPU-VM | Ingestion, Klassifikation, Retrieval, Evaluation und lokales Training | Mandatsinhalt und abgeleitete Daten |
+| Mandats-Spoke | verschlüsseltes Object Volume | kurzlebiger Quell-Snapshot und freigegebener Trainingsausschnitt | Mandatsinhalt |
+| Mandats-Spoke | PostgreSQL/pgvector oder gleichwertiger freigegebener OSS-Store | lokaler Retrieval-Index, Metadaten und Evidenzverweise | private abgeleitete Daten |
+| Mandats-Spoke | FLARE-Client und Egress Gateway | Jobdurchsetzung, Update-Filterung und Federation Transport | nur freigegebenes Lernsignal |
+| Plattform-Hub | FLARE-Server | Scheduling und Kohortenaggregation | geschützte Updates und aggregierter Zustand |
+| Plattform-Hub | private OCI-Registry | signierte Parent- und Job-Images | freigegebene Softwareartefakte |
+| Plattform-Hub | Modell-Registry/Object Store | Basismodellmanifest und release-geprüfte gemeinsame Adapter | freigegebene gemeinsame Artefakte |
+| Plattform-Hub | Append-only-Auditziel | zentrale Run-, Freigabe-, Aggregations- und Release-Evidenz | inhaltsfreie Betriebsevidenz |
+
+Azure-Dienste in dieser Zuordnung sind Plattformabhängigkeiten und keine Erweiterung der strikten Open-Source-AI-Tool-Baseline. Der Anwendungs-Workload soll portabel bleiben und, wo praktikabel, offene Schnittstellen verwenden.
+
+## Identitätsdomäne und Mandatstrennung
+
+| Frage | Designentscheidung |
+|---|---|
+| Wem gehört die Identitätsdomäne? | die Strategieberatung betreibt einen zentralen Entra-Tenant |
+| Werden Kunden-IdPs föderiert? | nein; Kunden sind in diesem Use Case Data Subjects beziehungsweise Vertragsparteien und keine technischen Federation Sites |
+| Wie werden Menschen getrennt? | Mandatsgruppen, SharePoint ACLs, Purview-Segmente, Conditional Access und regelmäßiges Access Review |
+| Wie werden Maschinen getrennt? | eine nicht wiederverwendbare Workload Identity je Mandat mit ausdrücklicher Selected-Ressourcenzuweisung |
+| Wo findet das Lernen statt? | in von der Beratung betriebenen Runtimes, deren Zugriff auf genau eine Mandatszelle beschränkt ist |
+| Was wird föderiert? | nur freigegebene Lernsignale zwischen intern getrennten Mandatszellen; niemals SharePoint-Inhalte oder Zugriffstokens |
+
+Die zentrale Ablage der Quellenlandschaft macht sie nicht zu einem gemeinsamen Korpus. Storage-Eigentum, Leseberechtigung in einem Mandat und Erlaubnis zur mandatübergreifenden Wiederverwendung sind drei getrennte Entscheidungen.
+
+## Identitäts- und Schlüsseldesign
+
+| Credential | Umfang und Inhaber | Speicherung | Rotation und Widerruf |
+|---|---|---|---|
+| Entra Workload Identity | eine Identität je Mandat, nur ausgewählte Leseberechtigung | föderierter Kubernetes Service Account oder Managed Identity; kein Secret im Image | Service Principal deaktivieren und Ressourcenzuweisung unabhängig entfernen |
+| FLARE-Site-Zertifikat | eindeutiger Site-Name und Organisation | site-eigener Key-Vault-/HSM-gestützter Secret Mount, soweit unterstützt | kurzlebige Betriebs-Policy; Kit nach Kompromittierung neu provisionieren |
+| FLARE Root CA | Federation Trust Anchor | offline oder in stark kontrollierter Plattform-Sicherheitsgrenze | dokumentierte Zeremonie; neues Trust Bundle über freigegebenen Kanal verteilen |
+| Image-Signing-Identität | ausschließlich CI-Release-Dienst | geschützter Signing Service | Signer widerrufen und Digest in Admission Policy sperren |
+| Storage-Verschlüsselungsschlüssel | je Mandatszelle ein Customer-Managed Key, sofern erforderlich | Mandats-Key-Vault | rotieren, ohne Plattformbetreibern Dokumentzugriff zu geben |
+
+Microsoft-Graph-Zugriff benötigt sowohl die Selected Application Permission als auch eine ausdrückliche Zuweisung zur ausgewählten Ressource. Zu bevorzugen sind der engste praktikable Selected Scope und die Read-Rolle. Information Barriers bleiben für Personen und Site-Mitgliedschaft relevant; App-only-Zugriff wird separat geprüft, weil Microsoft einen optionalen App-Bypass dokumentiert. Siehe [Selected Permissions](https://learn.microsoft.com/en-us/graph/permissions-selected-overview) und [Information Barriers mit SharePoint](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint).
+
+## Netzwerk-Policy und Ports
+
+Alle Regeln sind quell- und zielspezifisch. `Any/Any`-Egress, Spoke-zu-Spoke-Routen, eingehende zentrale Administration und direkte FLARE-Ad-hoc-Verbindungen werden verweigert.
+
+| Quelle | Ziel | Protokoll/Port | Zweck |
+|---|---|---:|---|
+| Mandats-Runtime | Enterprise DNS | UDP/TCP 53 | freigegebene Namensauflösung |
+| Mandats-Runtime | Enterprise-Zeitquelle | UDP 123 | Zeitstempel und Zertifikatsgültigkeit |
+| Mandats-Runtime | Entra-Tokenendpunkte | TCP 443 | Workload-Tokenbezug |
+| Mandats-Runtime | Microsoft-Graph-/SharePoint-Endpunkte | TCP 443 | ausgewählte read-only Ingestion |
+| Mandats-Runtime | private Registry/Modell-Mirror | TCP 443 | per Digest fixierte freigegebene Artefakte |
+| FLARE-Client | zentraler FLARE-Parent-Endpunkt | fixer provisionierter TCP-Port, POC-Kandidat 8002 | authentifizierte Federation Session |
+| Operations Runner | FLARE-Administrationsendpunkt | separat provisionierter fixer TCP-Port, POC-Kandidat 8003 | eingeschränkter Jobbetrieb |
+| Mandats-Runtime | Monitoring Collector | TCP 443 oder freigegebener Collector-Port | inhaltsfreie Security- und Health-Events |
+
+Die finalen FLARE-Ports und Hostnamen werden bei der Provisionierung gesetzt und müssen zu Zertifikaten, DNS, Load Balancer und Firewall passen. NVIDIA verlangt korrekte Auflösung des provisionierten Hostnamens und Erreichbarkeit des FLARE-Serverports. Direkte Ad-hoc-Verbindungen bleiben deaktiviert. Siehe [FLARE Deployment](https://nvflare.readthedocs.io/en/main/user_guide/admin_guide/deployment/overview.html) und [Communication Configuration](https://nvflare.readthedocs.io/en/main/user_guide/admin_guide/configurations/communication_configuration.html).
+
+## Workload-Paketierung und Policy
+
+- getrennte, per Digest fixierte Parent- und Job-Images pflegen;
+- je Teilnehmer ein signiertes FLARE Startup Kit erzeugen und niemals einen privaten Site-Schlüssel in eine andere Zelle kopieren;
+- Produktiv-Workloads vorinstallieren und dynamische Bring-Your-Own-Code-Übertragung deaktivieren;
+- freigegebene lokale Datensätze read-only in Jobcontainer mounten;
+- Site Policy vor Jobannahme und vor Ergebnisexport durchsetzen;
+- ausschließlich deklarierte Adapter-Tensoren, aggregierte Metriken und Evidenzmanifest exportieren;
+- abgelehnte Jobs und Updates quarantänisieren, ohne deren Inhalte weiterzuleiten;
+- gemeinsame Adapter-Releases signieren und per Digest statt über veränderliche Tags verteilen.
+
+FLARE dokumentiert signierte Startup Kits, site-eigene Policies, read-only Dataset Mounts sowie getrennte Parent-/Job-Containerrollen. Siehe [Deployment Overview](https://nvflare.readthedocs.io/en/main/user_guide/admin_guide/deployment/overview.html), [Container Deployment](https://nvflare.readthedocs.io/en/main/user_guide/admin_guide/deployment/containerized_deployment.html) und [FLARE Security](https://nvidia.github.io/NVFlare/security/).
+
+## Erste Sizing-Profile
+
+Dies sind Budgetrahmen und keine Leistungszusagen.
+
+| Profil | Mandatszelle | Zentraler Dienst | Zu erbringender Nachweis |
+|---|---|---|---|
+| Discovery | 8–16 vCPU, 32–64 GB RAM, 0,5–1 TB verschlüsselte SSD, keine GPU | 8 vCPU, 32 GB RAM | Graph-Zugriff, Klassifikation, RAG und Evidenzfluss |
+| LoRA-POC | 16–32 vCPU, 128–256 GB RAM, 1 GPU mit 48–80 GB VRAM, 2 TB NVMe | 16 vCPU, 64 GB RAM, 1 TB SSD | Adaptertraining der 7B–14B-Klasse und Aggregation über drei Sites |
+| Produktionskandidat | 32–64 vCPU, 256–512 GB RAM, 1–4 freigegebene GPUs, 2–8 TB NVMe | 16–32 vCPU, 64–128 GB RAM, resilienter disk-backed Workspace | bis zu zwanzig Sites, parallele Jobs und kontrollierte Evaluation |
+
+Modellgröße, Sequenzlänge, Quantisierung, Batchgröße, Adapterrang, Privacy-Mechanismus, Updatefrequenz und Parallelität bestimmen den tatsächlichen Bedarf. Gemessene Spitzenwerte für VRAM, RAM, temporären Speicher, Netzwerkvolumen und Rundendauer werden vor der SKU-Auswahl dokumentiert.
+
+## Verfügbarkeit und Recovery
+
+Der POC verwendet einen zentralen FLARE-Server und reproduzierbare, wegwerfbare Client-Runtimes. Ein Produktivdesign muss das vom fixierten FLARE-Release unterstützte Hochverfügbarkeitsmuster validieren; zusätzliche generische Kubernetes-Replikate eines zustandsbehafteten Koordinators gelten nicht automatisch als sicher. Gesichert werden Konfiguration, signierte Manifeste, Audit Records und freigegebene Adapter, aber keine temporären SharePoint-Inhalte. Recovery Point und Recovery Time Objectives werden für Orchestrierung, Evidenz und lokales Retrieval getrennt definiert.
+
+Jeder Recovery-Test muss nachweisen, dass eine Ersatzzelle nur ihre eigene Identität, Berechtigungen, Schlüssel und lokalen Zustände erhält, veraltete Updates nicht in spätere Runden gelangen und widerrufene Sites keine neue Verbindung herstellen können.
+
+## Betriebsrollen
+
+| Rolle | Darf | Darf nicht |
+|---|---|---|
+| Mandats-Data-Owner | Quellen, Zweck, Aufbewahrung und lokale Outputs freigeben | ein anderes Mandat freigeben |
+| Mandats-Site-Operator | lokale Runtime, Mappings und Site Policy betreiben | eine andere Site prüfen oder Exportfilter schwächen |
+| Federation Operator | freigegebene Jobs planen und aggregierten Zustand beobachten | SharePoint, lokale Indizes oder individuelle Klartextupdates einsehen |
+| Model-Risk-Reviewer | Evaluation, Privacy Budget und Release freigeben | Quellenrechte oder Mandatsfreigabe umgehen |
+| Platform Security | CA-, Signing-, Vulnerability- und Incident-Kontrollen verwalten | Sicherheitsadministration zur Nutzung von Kundeninhalten einsetzen |
+| Auditor | Manifeste, Logs und Freigaben prüfen | unnötigen Quellinhalt erhalten |
+
+## Erforderliches Evidenzpaket
+
+Je Runde werden aufbewahrt: Architekturversion, Data-Purpose-Freigabe, Ressourcenzuweisungen, Site- und Jobidentitäten, Image- und Modelldigests, SBOM und Vulnerability-Entscheidung, Policy-Version, Kohortenmitgliedschaft, Privacy-Parameter, Update-Hashes, aggregierte Metriken, Leakage-Tests, Freigebende, Release-Signatur, Deploymentstatus, Aufbewahrungsfrist und Incident-Verweise.
+
+## Implementierungsfolge und Abnahme
+
+1. Drei synthetische SharePoint-Sites und drei synthetische Entra-Identitäten erstellen.
+2. Verweigerung von Cross-Site-Zugriff und Verhalten der App-only-Grenze nachweisen.
+3. Drei isolierte Runtimes und einen zentralen FLARE-Dienst mit festen ausgehenden Routen deployen.
+4. Einen signierten, vorinstallierten No-Data-Health-Job ausführen und korrelierte Evidenz erfassen.
+5. Synthetische LoRA-Federation mit Canary Secrets und Mindestkohorte ausführen.
+6. Bösartige Jobs sowie Update-Isolation, Routing, Identität und Memorisation testen.
+7. Ressourcen, Update-Schutz und Recovery benchmarken.
+8. Vor einem echten Mandatspiloten ein Risk-Acceptance-Dossier erstellen.
+
+Die Abnahme verlangt null Cross-Site-Lesezugriffe, keine rohen oder abgeleiteten privaten Inhalte im Hub, keine direkten Site-Routen, reproduzierbare signierte Releases, erfolgreichen Widerruf und Recovery sowie dokumentiertes verbleibendes Privacy Leakage. Rechtliche und vertragliche Erlaubnis bleibt ein getrenntes Gate.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "docs/de/deployment.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fde%2Fgovernance.md> a pc:KnowledgeDocument ;
+    pc:content """# Governance
+
+[Überblick](../../de/README.md) · Architektur (historical local source: `architecture.md`) · Deployment (historical local source: `deployment.md`) · Workflow (historical local source: `workflow.md`) · Toolchain (historical local source: `toolchain.md`) · Governance (historical local source: `governance.md`) · English (historical local source: `../en/governance.md`)
+
+## Leitprinzip
+
+Datenzugriff, lokale Nutzung, Trainingsnutzung, mandatsübergreifender Transfer, Aggregation und Modellfreigabe sind getrennte Entscheidungen. Eine Freigabe auf einer Stufe beinhaltet keine Freigabe der nächsten.
+
+```mermaid
+flowchart LR
+    A["Zugriff"] --> B["Lokale Nutzung"]
+    B --> C["Training"]
+    C --> D["Export"]
+    D --> E["Aggregation"]
+    E --> F["Release"]
+```
+
+Jeder Übergang benötigt eine ausdrückliche Policy-Entscheidung und Evidenz.
+
+## Informationsklassen
+
+| Klasse | Typischer Inhalt | Standardbehandlung |
+|---|---|---|
+| Öffentlich | freigegebene Publikationen und öffentliche Methoden | nach Rechteprüfung geeignet |
+| Wiederverwendbare Methode | ausdrücklich freigegebene abstrakte Methoden | nach Kontrollen föderierbar |
+| Vertrauliches Mandat | interne Analyse und Kundenprozesse | nur lokal |
+| Hochsensitiv | Preise, Angebote, Kapazität, M&A, Strategie, Personendaten | von Federation ausschließen |
+| Unbekannt | unklare Herkunft, Rechte oder Zweckbindung | ablehnen |
+
+## Release Gate
+
+Ein gemeinsamer Adapter wird erst Release-Kandidat, wenn Legal, Kartellrecht, Privacy, Security, Model Risk und Mandatsverantwortung den definierten Zweck, die Evidenz, Angriffe und Restrisiken geprüft haben.
+
+Technische Kontrollen reduzieren Risiken, erzeugen aber keine Rechte. Modellupdates können weiterhin Informationen offenlegen. Eine nicht extrahierte Canary belegt nur das Ergebnis eines definierten Tests und nicht, dass Leakage unmöglich ist.
+
+## Veröffentlichung des Repositories
+
+Dieses öffentliche Repository enthält ausschließlich Beschreibungen. Die [Veröffentlichungs-Policy](../../de/PUBLICATION_POLICY.md) regelt die Inhaltsaufnahme, die [Open-Source-Werkzeugbasis](../../de/OPEN_SOURCE_BASELINE.md) Werkzeugangaben und das automatische Publication Gate einen Mindestscan. Human Review bleibt verpflichtend.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "docs/de/governance.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fde%2Ftoolchain.md> a pc:KnowledgeDocument ;
+    pc:content """# Toolchain
+
+[Überblick](../../de/README.md) · Architektur (historical local source: `architecture.md`) · Deployment (historical local source: `deployment.md`) · Workflow (historical local source: `workflow.md`) · Toolchain (historical local source: `toolchain.md`) · Governance (historical local source: `governance.md`) · English (historical local source: `../en/toolchain.md`)
+
+## Empfohlener Open-Source-orientierter Stack
+
+| Ebene | Kandidat | Rolle | Einordnung |
+|---|---|---|---|
+| Datenaufbereitung | [NeMo Curator](https://docs.nvidia.com/nemo/curator/latest/) | lokale Filterung, Deduplizierung, Decontamination | gezielter Einsatz |
+| Fine-Tuning | [NeMo AutoModel](https://docs.nvidia.com/nemo/automodel/latest/) | lokales SFT und LoRA/PEFT | bevorzugte Trainingsschicht |
+| Federation | [NVIDIA FLARE](https://nvflare.readthedocs.io/en/main/) | Orchestrierung, Policy, geschützte Aggregation | föderierte Kernschicht |
+| Evaluation | [NeMo Evaluator](https://docs.nvidia.com/nemo/evaluator) plus eigene Tests | reproduzierbare Modellevaluation | Rahmen, nicht alleinige Autorität |
+| Post-Training | [NeMo RL](https://docs.nvidia.com/nemo/rl/index.html) | Preference Learning oder RL | später, nach belastbarem Feedback |
+| Skalierung | [NeMo Framework](https://docs.nvidia.com/nemo-framework/index.html) / [Megatron Core](https://docs.nvidia.com/megatron-core/developer-guide/latest/) | großes oder verteiltes Training | nur bei gemessenem Bedarf |
+| Inferenz | [TensorRT-LLM](https://docs.nvidia.com/tensorrt-llm/) | optionale lokale Optimierung | nach Modellvalidierung |
+
+Vor einer Implementierung sind konkretes Release, Repository-Lizenz, enthaltene Abhängigkeiten, Container-Bedingungen und Modelllizenz zu prüfen. Siehe [Open-Source-Werkzeugbasis](../../de/OPEN_SOURCE_BASELINE.md).
+
+[NVIDIA NIM](https://docs.nvidia.com/nim/large-language-models/latest/introduction.html) und [NeMo Microservices](https://docs.nvidia.com/nemo/microservices/latest/) gehören nicht zur strikten Open-Source-Baseline. Sie können als Produktoptionen verglichen werden, benötigen aber eine getrennte kommerzielle und rechtliche Entscheidung.
+
+## Produkt- und Dienstreferenz { #produkt-und-dienstreferenz }
+
+Die folgenden Links führen zu offiziellen Produkt- oder Projektdokumentationen. Die Aufnahme erklärt die Architektur; sie ist keine Freigabe einer Lizenz, Subscription, eines Modells, Deployments oder bestimmten Releases.
+
+### Microsoft- und Cloud-Plattform
+
+| Produkt oder Dienst | Was ist das? | Rolle und Grenze in diesem Entwurf | Offizielle Referenz |
+|---|---|---|---|
+| Microsoft 365 | Microsofts Cloud-Suite für Produktivität und Zusammenarbeit | Tenant-Grenze der autorisierten Quellenlandschaft | [Microsoft-365-Dokumentation](https://learn.microsoft.com/en-us/microsoft-365/) |
+| SharePoint Online | Dokument- und Kollaborationsdienst innerhalb von Microsoft 365 | maßgeblicher Dokumentenspeicher für Berechtigungen, Versionen, Aufbewahrung und Labels | [SharePoint-Einführung](https://learn.microsoft.com/en-us/sharepoint/introduction) |
+| Microsoft Entra ID | Cloud-Dienst für Identitäts- und Zugriffsmanagement | authentifiziert Personen und gibt jedem Mandats-Workload eine getrennt kontrollierte Identität | [Was ist Microsoft Entra?](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra) |
+| Microsoft Graph | REST-API- und SDK-Gateway zu Microsoft-Cloud-Daten | read-only Zugriffspfad zu ausdrücklich zugewiesenen SharePoint-Ressourcen; kein neues Berechtigungssystem | [Microsoft-Graph-Überblick](https://learn.microsoft.com/en-us/graph/overview) |
+| Microsoft Purview Information Barriers | Policy-Kontrollen zur Einschränkung von Kommunikation und Zusammenarbeit zwischen definierten Segmenten | unterstützt Personen- und Site-Trennung; App-only-Zugriff benötigt weiterhin eine unabhängige Grenzprüfung | [Information Barriers mit SharePoint](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint) |
+| Microsoft Azure | kommerzielle Cloud-Plattform | hostet isolierte Mandats-Spokes und den zentralen Plattform-Hub; außerhalb der strikten OSS-Baseline | [Azure-Dokumentation](https://learn.microsoft.com/en-us/azure/) |
+| Azure Virtual Network | isoliertes softwaredefiniertes Netzwerk in Azure | bildet die jeweilige Hub- oder Spoke-Netzwerkgrenze und transportiert nur ausdrücklich zugelassene Routen | [Virtual-Network-Überblick](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview) |
+| Azure Kubernetes Service (AKS) | verwalteter Kubernetes-Dienst | mögliche Workload-Runtime; Namespaces allein gelten nicht als produktive Informationsbarriere | [AKS-Überblick](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) |
+| Azure Virtual Machines / VM Scale Sets | verwaltete virtuelle Compute-Instanzen und skalierbare Gruppen | alternative gehärtete Runtime, wenn dedizierte Infrastruktur gegenüber AKS bevorzugt wird | [Virtual Machines](https://learn.microsoft.com/en-us/azure/virtual-machines/overview) · [VM Scale Sets](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/overview) |
+| Azure Private Link Service | private Anbindung eines Dienstes über Azure Private Endpoints | optionale private Bereitstellung des zentralen FLARE-Endpunkts über Netzwerkgrenzen | [Private-Link-Service-Überblick](https://learn.microsoft.com/en-us/azure/private-link/private-link-service-overview) |
+| Azure Key Vault | verwalteter Speicher für Schlüssel, Secrets und Zertifikate | möglicher geschützter Speicher für mandatsbezogene Schlüssel und FLARE-Site-Credentials | [Key-Vault-Überblick](https://learn.microsoft.com/en-us/azure/key-vault/general/overview) |
+
+### Offene Daten- und Paketierungsbausteine
+
+| Komponente | Was ist das? | Rolle und Grenze in diesem Entwurf | Offizielle Referenz |
+|---|---|---|---|
+| PostgreSQL | relationale Open-Source-Datenbank | optionaler lokaler Metadaten- und Evidenzspeicher innerhalb einer Mandatszelle | [PostgreSQL-Dokumentation](https://www.postgresql.org/docs/) |
+| pgvector | Open-Source-Erweiterung für Vektorähnlichkeitssuche in PostgreSQL | optionaler lokaler Retrieval-Index; Vektoren bleiben privat im Mandat | [pgvector-Projekt und Lizenz](https://github.com/pgvector/pgvector) |
+| Open Container Initiative (OCI) | offene Spezifikationen für Container-Images, Runtimes und Distribution | Interoperabilitätsbasis der privaten Image-Registry; kein Registry-Produkt | [OCI-Spezifikationen](https://opencontainers.org/) |
+
+### Publikationsschicht
+
+| Produkt | Was ist das? | Verwendung in diesem Repository | Offizielle Referenz |
+|---|---|---|---|
+| GitHub Pages | statisches Website-Hosting aus einem GitHub-Repository | veröffentlicht die geprüfte Markdown-Präsentation aus dem committed Source | [GitHub-Pages-Dokumentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) |
+| Material for MkDocs | Open-Source-Dokumentationstheme mit Site-Generator-Integration | rendert die zweisprachige Präsentation; die exakte Abhängigkeit ist in [`requirements-pages.txt`](https://github.com/ofunk-nvidia/Federated/blob/main/requirements-pages.txt) fixiert | [Material-for-MkDocs-Dokumentation](https://squidfunk.github.io/mkdocs-material/) |
+| Mermaid | textbasierte Diagrammsyntax mit Renderer | hält Architekturdiagramme in Markdown prüfbar und auf GitHub renderbar | [Mermaid-Dokumentation](https://mermaid.js.org/intro/) |
+
+## Zentrale Begriffe
+
+| Begriff | Bedeutung in diesem Entwurf |
+|---|---|
+| RAG | Retrieval-Augmented Generation: autorisierte lokale Evidenz wird zur Anfragezeit abgerufen, statt sie in gemeinsame Modellgewichte zu übernehmen |
+| SFT | Supervised Fine-Tuning mit geprüften Eingabe-/Ausgabebeispielen |
+| LoRA / PEFT | parameter-effiziente Tuning-Verfahren, die einen kleinen Adapter statt aller Basismodellparameter aktualisieren |
+| Differential Privacy (DP) | kalibriertes Rauschen und Beitragsbegrenzung zur Reduktion, nicht Beseitigung, des Offenlegungsrisikos |
+| HSM | Hardware Security Module zum Schutz kryptografischer Schlüssel und Signaturvorgänge |
+| SBOM | Software Bill of Materials mit Komponenten und Versionen für Prüfung und Vulnerability Management |
+
+## Verantwortungsverteilung
+
+```mermaid
+flowchart TD
+    C["NeMo Curator\\nlokale Datenqualität"] --> A["NeMo AutoModel\\nlokales LoRA-Training"]
+    A --> F["NVIDIA FLARE\\nföderierte Orchestrierung"]
+    F --> E["Evaluator und eigene Gates"]
+    E --> R["Optional NeMo RL\\nspäteres Post-Training"]
+```
+
+## Auswahlprinzip
+
+Der Stack ist modular. NVIDIA FLARE entscheidet nicht über Datenrechte und ersetzt nicht den lokalen Trainer. NeMo-Werkzeuge ersetzen weder Mandatsberechtigungen noch unabhängige rechtliche Prüfung oder Leakage-Tests. Jede Komponente muss ihren Nutzen in einem messbaren POC belegen.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "docs/de/toolchain.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fde%2Fworkflow.md> a pc:KnowledgeDocument ;
+    pc:content """# Workflow
+
+[Überblick](../../de/README.md) · Architektur (historical local source: `architecture.md`) · Deployment (historical local source: `deployment.md`) · Workflow (historical local source: `workflow.md`) · Toolchain (historical local source: `toolchain.md`) · Governance (historical local source: `governance.md`) · English (historical local source: `../en/workflow.md`)
+
+## Kontrollierter Lernzyklus
+
+```mermaid
+flowchart TD
+    A["Autorisierte lokale Quellen"] --> B["Rechte- und Sensitivitätsklassifikation"]
+    B --> C{"Erlaubte Nutzung"}
+    C -->|"nur lokal"| D["Privates RAG oder Adapter"]
+    C -->|"föderierbar"| E["Lokales LoRA-Training"]
+    C -->|"gesperrt"| F["Ablehnen und auditieren"]
+    E --> G["Parameter-, Privacy- und Leakage-Prüfung"]
+    G --> H["Geschützte Kohortenaggregation"]
+    H --> I["Unabhängige Release-Evaluation"]
+```
+
+## Reihenfolge des Proof of Concept
+
+| Stufe | Frage | Exit-Evidenz |
+|---|---|---|
+| 0. Entscheidungen | Was ist erlaubt, nützlich und messbar? | Threat Model, Lizenzen, Owner, Metriken |
+| 1. Isolation | Bleiben drei synthetische Sites getrennt? | negative Zugriffstests |
+| 2. Lokale Baseline | Liefert lokales RAG oder LoRA Mehrwert? | Vergleich mit eingefrorenem Basismodell |
+| 3. Federation | Lassen sich kompatible Adapter aggregieren? | reproduzierbarer Cross-Site-Lauf |
+| 4. Privacy | Was kosten Clipping, DP oder geschützte Aggregation? | Utility-/Privacy-Benchmark |
+| 5. Red Team | Lassen sich Canaries oder Site-Identität extrahieren? | dokumentierte Angriffsergebnisse |
+| 6. Entscheidung | Ist ein Kunden-Lab gerechtfertigt? | Go-, Change- oder Stop-Empfehlung |
+
+## Mindestevidenz für ein Release
+
+- Provenienz und Nutzungsklasse jedes Trainingsbeispiels;
+- genaue Modell-, Adapter-, Job-, Policy- und Abhängigkeitsversionen;
+- erzwungene Mindestkohorte und Update-Schema-Prüfung;
+- Nutzenvergleich mit eingefrorenem Basismodell und Local-only-Alternativen;
+- Memorisation-, Extraction-, Membership- und Cross-Engagement-Tests;
+- signierte Freigaben und dokumentierte Restrisiken;
+- Rückruf-, Widerrufs-, Incident- und Mandatsaustrittsverfahren.
+
+Der hier beschriebene POC ist ausschließlich ein Blueprint. Die Umsetzung gehört in ein getrenntes freigegebenes privates Repository.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "docs/de/workflow.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fen%2Farchitecture.md> a pc:KnowledgeDocument ;
+    pc:content """# Architecture
+
+[Overview](../../README.md) · Architecture (historical local source: `architecture.md`) · Deployment (historical local source: `deployment.md`) · Workflow (historical local source: `workflow.md`) · Toolchain (historical local source: `toolchain.md`) · Governance (historical local source: `governance.md`) · Deutsch (historical local source: `../de/architecture.md`)
+
+## Design objective
+
+Preserve every engagement boundary while creating only a separately approved shared capability. [SharePoint](https://learn.microsoft.com/en-us/sharepoint/introduction), [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra), and [Microsoft Purview Information Barriers](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint) remain the authority for document access. [NVIDIA FLARE](https://nvflare.readthedocs.io/en/main/) governs which local learning updates may enter aggregation. See the product and service reference (historical local source: `toolchain.md#product-and-service-reference`) for roles, boundaries, and further official documentation.
+
+```mermaid
+flowchart TB
+    CP["Federated control plane"]
+    A["Engagement A\\nidentity, data, private AI"]
+    B["Engagement B\\nidentity, data, private AI"]
+    C["Engagement C\\nidentity, data, private AI"]
+    GA["Common adapter candidate"]
+    A -->|"approved protected update"| CP
+    B -->|"approved protected update"| CP
+    C -->|"approved protected update"| CP
+    CP -->|"cohort aggregation"| GA
+```
+
+## Knowledge layers
+
+| Layer | Purpose | Location | Transferable? |
+|---|---|---|---:|
+| Base model | general language and reasoning capability | identical deployment at every site | version only |
+| Private RAG | current engagement facts and evidence | engagement boundary | no |
+| Private adapter | engagement-specific behaviour where justified | engagement boundary | no |
+| Federated adapter | explicitly reusable abstract capability | local training, protected aggregation | only through release path |
+| Released common adapter | approved shared capability | authorised sites | yes, after gate |
+
+## Physical deployment: centrally hosted, separated engagement cells
+
+This use case assumes that the authorised source estate is centrally held in the strategy consultancy's Microsoft 365 tenant. Customers are not separate identity providers or FLARE sites. Each engagement receives its own isolated runtime, workload identity, storage, keys, logs, and FLARE client inside the consultancy-controlled cloud. The central FLARE service coordinates jobs and aggregates approved updates; it receives neither SharePoint documents nor retrieval indexes.
+
+```mermaid
+flowchart TB
+    subgraph E1["Engagement A cloud cell"]
+        S1["SharePoint A"] --> W1["Entra-scoped worker A"]
+    end
+    subgraph E2["Engagement B cloud cell"]
+        S2["SharePoint B"] --> W2["Entra-scoped worker B"]
+    end
+    subgraph E3["Engagement C cloud cell"]
+        S3["SharePoint C"] --> W3["Entra-scoped worker C"]
+    end
+    W1 -->|"protected update"| CP["Central FLARE service"]
+    W2 -->|"protected update"| CP
+    W3 -->|"protected update"| CP
+    CP --> CA["Release-gated common adapter"]
+```
+
+An engagement cell is a security boundary, not just a logical tenant label. Separate subscriptions or resource groups are useful operational containers, but isolation must ultimately be enforced by identity, network, cryptographic, storage, and policy controls.
+
+## Microsoft 365 data-access plane
+
+| Layer | Reference control | Important limitation |
+|---|---|---|
+| Entra ID | one dedicated application or workload identity per engagement; certificate or federated credential; no shared secret in code | identity separation does not grant or remove SharePoint rights by itself |
+| Microsoft Graph | read-only `Sites.Selected`, or the narrower selected list/file scope where practical; explicit assignment to the engagement resource | tenant-wide `Sites.Read.All` is outside this design |
+| SharePoint | existing site, library, item permissions, retention, and sensitivity metadata remain authoritative | the ingestion worker must never broaden access or create a shadow permission model |
+| Purview Information Barriers | align the site and human team to the engagement segment and retain audit evidence | app-only access needs separate review; Microsoft documents an opt-in app bypass, so IB alone is not an application boundary |
+| Local processing | short-lived encrypted staging, classification, retrieval, private adaptation, and federatable adaptation inside the cell | raw documents, chunks, embeddings, prompts, and private adapters do not enter the FLARE channel |
+
+Microsoft documents that Selected permissions require both Entra consent and an explicit assignment to the selected SharePoint resource. It also documents the behavior of Explicit Information Barrier sites and the special treatment of app-only access. See [Selected permissions](https://learn.microsoft.com/en-us/graph/permissions-selected-overview) and [Information Barriers with SharePoint](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint).
+
+## Network and federation plane
+
+This reference design is hub-and-spoke, not peer-to-peer. FLARE clients connect to the central server; direct ad-hoc client connections remain disabled. NVIDIA documents server-connected client cells as the backbone topology and notes that ad-hoc direct connections are optional and disabled by default. See [FLARE communication configuration](https://nvflare.readthedocs.io/en/main/user_guide/admin_guide/configurations/communication_configuration.html).
+
+| Zone | Permitted flow | Denied by default |
+|---|---|---|
+| Engagement cell to Microsoft 365 | authenticated read calls to the assigned Graph/SharePoint resources | other sites, tenant-wide enumeration, anonymous download |
+| Engagement cell to FLARE | outbound authenticated and encrypted session to fixed central endpoints | inbound administration from the aggregator and client-to-client routes |
+| FLARE aggregation zone | approved job packages, protected updates, aggregate metrics, signed release candidates | SharePoint tokens, raw content, retrieval stores, individual client disclosure |
+| Operations plane | health, version, policy decision, and audit events with content-free fields | prompts, filenames, code names, document text, customer identifiers where avoidable |
+
+Private connectivity, a controlled egress proxy, or tightly allowlisted public endpoints can implement the route according to the selected cloud. Exact endpoints, ports, DNS, certificate lifecycle, update protection, and recovery behavior are POC decisions and must be threat-modelled before deployment.
+
+## Audit evidence per training round
+
+- immutable identities of the job, base model, adapter schema, sites, and approvers;
+- hashes and signatures for code, configuration, container images, and released adapter;
+- local proof of source classification and access decision without exporting source content;
+- central proof of cohort threshold, privacy parameters, aggregation, tests, and release decision;
+- Entra, SharePoint/Purview, network, FLARE, and artefact-registry logs correlated through non-client-sensitive run identifiers;
+- retention, revocation, incident, and reproducibility records.
+
+## Trust boundaries
+
+- one workload identity and runtime per engagement;
+- no central identity with broad access to all engagement sites;
+- separate storage for private and federatable examples;
+- allowlisted jobs and adapter parameters;
+- no plaintext visibility of individual updates as the target state;
+- minimum cohort, clipping, privacy controls, anomaly detection, and signed releases;
+- content-free central telemetry wherever possible.
+
+## Failure model
+
+The design assumes that a client, job, aggregator, administrator, or model can fail or be compromised. Controls are layered because encryption, differential privacy, information barriers, and legal agreements solve different parts of the problem.
+
+## Architecture decision still required
+
+The central question is not whether federation is technically possible. It is which learning object is sufficiently abstract, authorised, useful, and leakage-resistant to cross an engagement boundary.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "docs/en/architecture.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fen%2Fdeployment.md> a pc:KnowledgeDocument ;
+    pc:content """# Deployment design
+
+[Overview](../../README.md) · Architecture (historical local source: `architecture.md`) · Deployment (historical local source: `deployment.md`) · Workflow (historical local source: `workflow.md`) · Toolchain (historical local source: `toolchain.md`) · Governance (historical local source: `governance.md`) · Deutsch (historical local source: `../de/deployment.md`)
+
+## Status and scope
+
+This is a reviewable low-level reference design, not a production configuration. It turns the logical architecture into concrete component, identity, network, sizing, operations, and evidence decisions for a synthetic three-cell POC and a possible twenty-cell production service. Exact SKUs, regions, endpoints, and FLARE settings require benchmarking and formal approval in a separate private implementation repository.
+
+## Recommended Azure topology
+
+```mermaid
+flowchart TB
+    M365["Microsoft 365\\nSharePoint + Purview"]
+    subgraph S["Engagement spoke"]
+        ID["Dedicated Entra identity"]
+        RT["Isolated AKS or GPU VM runtime"]
+        LS["Encrypted local stores"]
+        ID --> RT --> LS
+    end
+    subgraph H["Platform hub"]
+        FL["FLARE server"]
+        AR["Private image and model registry"]
+        AU["Central audit store"]
+    end
+    M365 -->|"Graph read, selected scope"| RT
+    RT -->|"outbound protected update"| FL
+    AR -->|"signed approved artefact"| RT
+    FL --> AU
+```
+
+This is one centrally operated enterprise environment: the strategy consultancy owns the [Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/) tenant, [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra) tenant and [Microsoft Azure](https://learn.microsoft.com/en-us/azure/) platform. Customers do not provide identity federation and are not [NVIDIA FLARE](https://nvflare.readthedocs.io/en/main/) participants. Their engagement material is held centrally but must remain non-shareable across mandate teams.
+
+Use a separate platform subscription for the central service and a dedicated spoke VNet for every engagement cell inside the consultancy-controlled Azure estate. All workload identities belong to the consultancy's Entra tenant, but each is independently permissioned to its selected SharePoint resource. For a synthetic POC, one [Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) cluster may host three strongly separated namespaces because no client material is permitted. For production engagement data, the reference target is a dedicated AKS cluster or hardened GPU VM/VM scale set per engagement spoke; namespace isolation alone is not the information barrier.
+
+The central FLARE endpoint is exposed privately through an internal load balancer and, where cross-subscription connectivity requires it, an [Azure Private Link Service](https://learn.microsoft.com/en-us/azure/private-link/private-link-service-overview). Peering is acceptable only when routing tables and network security rules prevent spoke-to-spoke paths. The public documentation repository never deploys this infrastructure. See the product and service reference (historical local source: `toolchain.md#product-and-service-reference`) for concise definitions and official sources.
+
+## Component allocation
+
+| Boundary | Component | Responsibility | Data classification |
+|---|---|---|---|
+| Microsoft 365 | SharePoint Online | authoritative documents, ACLs, versions and retention | engagement content |
+| Microsoft 365 | Entra ID | workload identity and token issuance | identity metadata |
+| Microsoft 365 | Purview Information Barriers | human collaboration boundary and audit events | segment metadata |
+| Engagement spoke | AKS workload or hardened GPU VM | ingestion, classification, retrieval, evaluation and local training | engagement content and derived data |
+| Engagement spoke | encrypted object volume | short-lived source snapshot and approved training slice | engagement content |
+| Engagement spoke | PostgreSQL/pgvector or equivalent approved OSS store | local retrieval index, metadata and evidence pointers | derived private data |
+| Engagement spoke | FLARE client and outbound gateway | job enforcement, update filtering and federation transport | approved learning signal only |
+| Platform hub | FLARE server | scheduling and cohort aggregation | protected updates and aggregate state |
+| Platform hub | private OCI registry | signed parent and job images | approved software artefacts |
+| Platform hub | model registry/object store | base-model manifest and release-gated common adapters | approved shared artefacts |
+| Platform hub | append-only audit target | central run, approval, aggregation and release evidence | content-free operational evidence |
+
+Azure services in this mapping are platform dependencies, not additions to the strict open-source AI-tool baseline. The application workload should remain portable and use open interfaces where practical.
+
+## Identity domain and engagement isolation
+
+| Question | Design decision |
+|---|---|
+| Who owns the identity domain? | the strategy consultancy operates one central Entra tenant |
+| Are customer IdPs federated? | no; customers are data subjects/contractual principals, not technical federation sites in this use case |
+| How are human users separated? | engagement groups, SharePoint ACLs, Purview segments, conditional access and periodic access review |
+| How are machines separated? | one non-reusable workload identity per engagement with explicit Selected resource assignment |
+| Where is learning performed? | in consultancy-operated runtimes whose access is restricted to one engagement cell |
+| What is federated? | only approved learning signals between internally separated engagement cells; never SharePoint content or access tokens |
+
+The central location of the source estate does not make it a shared corpus. Storage ownership, permission to read in one mandate, and permission to reuse across mandates are three different decisions.
+
+## Identity and key design
+
+| Credential | Scope and holder | Storage | Rotation and revocation |
+|---|---|---|---|
+| Entra workload identity | one identity per engagement, selected read permission only | federated Kubernetes service account or managed identity; no secret in image | disable service principal and remove resource assignment independently |
+| FLARE site certificate | unique site name and organisation | site-owned Key Vault/HSM-backed secret mount where supported | short-lived operational policy; re-provision kit after compromise |
+| FLARE root CA | federation trust anchor | offline or tightly controlled platform security boundary | documented ceremony; distribute new trust bundle through approved channel |
+| image-signing identity | CI release service only | protected signing service | revoke signer and block digest in admission policy |
+| storage encryption key | one customer-managed key per engagement cell where required | engagement Key Vault | rotate without granting platform operators document access |
+
+Microsoft Graph access requires both the Selected application permission and an explicit assignment to the selected resource. Prefer the narrowest practical selected scope and read role. Information Barriers remain valuable for people and site membership, but app-only access is reviewed separately because Microsoft documents an optional app bypass. See [Selected permissions](https://learn.microsoft.com/en-us/graph/permissions-selected-overview) and [Information Barriers with SharePoint](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint).
+
+## Network policy and ports
+
+All rules are source- and destination-specific. `Any/Any` outbound access, spoke-to-spoke routes, inbound central administration, and direct FLARE ad-hoc connections are denied.
+
+| Source | Destination | Protocol/port | Purpose |
+|---|---|---:|---|
+| engagement runtime | enterprise DNS | UDP/TCP 53 | approved name resolution |
+| engagement runtime | enterprise time source | UDP 123 | timestamp and certificate validity |
+| engagement runtime | Entra token endpoints | TCP 443 | workload token acquisition |
+| engagement runtime | Microsoft Graph/SharePoint endpoints | TCP 443 | selected read-only ingestion |
+| engagement runtime | private registry/model mirror | TCP 443 | digest-pinned approved artefacts |
+| FLARE client | central FLARE parent endpoint | fixed provisioned TCP port, POC candidate 8002 | authenticated federation session |
+| operations runner | FLARE administration endpoint | separately provisioned fixed TCP port, POC candidate 8003 | restricted job operations |
+| engagement runtime | monitoring collector | TCP 443 or approved collector port | content-free security and health events |
+
+The final FLARE ports and hostnames are set during provisioning and must match certificates, DNS, load balancer and firewall configuration. NVIDIA requires the provisioned hostname to resolve correctly and the FLARE server port to be reachable. Direct ad-hoc connections remain disabled. See [FLARE deployment](https://nvflare.readthedocs.io/en/main/user_guide/admin_guide/deployment/overview.html) and [communication configuration](https://nvflare.readthedocs.io/en/main/user_guide/admin_guide/configurations/communication_configuration.html).
+
+## Workload packaging and policy
+
+- maintain separate digest-pinned parent and job images;
+- generate one signed FLARE startup kit per participant and never copy a site private key to another cell;
+- preinstall production workloads; disable dynamic Bring Your Own Code submission;
+- mount approved local datasets read-only into job containers;
+- enforce site policy before job acceptance and before result export;
+- allow only the declared adapter tensors, aggregate metrics and evidence manifest to leave;
+- quarantine rejected jobs and updates without forwarding their contents;
+- sign common-adapter releases and distribute by digest, not mutable tag.
+
+FLARE documents signed startup kits, site-owned policies, read-only dataset mounts, and separate parent/job container roles. See [deployment overview](https://nvflare.readthedocs.io/en/main/user_guide/admin_guide/deployment/overview.html), [container deployment](https://nvflare.readthedocs.io/en/main/user_guide/admin_guide/deployment/containerized_deployment.html), and [FLARE security](https://nvidia.github.io/NVFlare/security/).
+
+## Initial sizing profiles
+
+These are budgeting envelopes, not performance commitments.
+
+| Profile | Engagement cell | Central service | Intended proof |
+|---|---|---|---|
+| discovery | 8–16 vCPU, 32–64 GB RAM, 0.5–1 TB encrypted SSD, no GPU | 8 vCPU, 32 GB RAM | Graph access, classification, RAG and evidence flow |
+| LoRA POC | 16–32 vCPU, 128–256 GB RAM, 1 GPU with 48–80 GB VRAM, 2 TB NVMe | 16 vCPU, 64 GB RAM, 1 TB SSD | 7B–14B-class adapter training and three-site aggregation |
+| production candidate | 32–64 vCPU, 256–512 GB RAM, 1–4 approved GPUs, 2–8 TB NVMe | 16–32 vCPU, 64–128 GB RAM, resilient disk-backed workspace | up to twenty sites, concurrent jobs and controlled evaluation |
+
+Model size, sequence length, quantisation, batch size, adapter rank, privacy mechanism, update frequency and concurrency determine the real requirement. Record measured peak VRAM, RAM, temporary disk, network volume and round duration before selecting a SKU.
+
+## Availability and recovery
+
+The POC uses one central FLARE server and reproducible, disposable client runtimes. A production design must validate the high-availability pattern supported by the pinned FLARE release; adding generic Kubernetes replicas to a stateful coordinator is not assumed to be safe. Back up configuration, signed manifests, audit records and released adapters, but not temporary SharePoint content. Define recovery point and recovery time objectives separately for orchestration, evidence and local retrieval.
+
+Each recovery test must prove that a replacement cell receives only its own identity, permissions, keys and local state; that stale updates cannot re-enter a later round; and that revoked sites cannot reconnect.
+
+## Operating roles
+
+| Role | May do | Must not do |
+|---|---|---|
+| engagement data owner | approve sources, purpose, retention and local outputs | approve another engagement |
+| engagement site operator | operate local runtime, mappings and site policy | inspect another site or weaken export filters |
+| federation operator | schedule approved jobs and observe aggregate health | access SharePoint, local indexes or plaintext individual updates |
+| model risk reviewer | approve evaluation, privacy budget and release | bypass source-rights or engagement approval |
+| platform security | manage CA, signing, vulnerability and incident controls | use security administration to consume client content |
+| auditor | verify manifests, logs and approvals | receive unnecessary source content |
+
+## Required evidence package
+
+For every round retain: architecture version, data-purpose approval, resource assignments, site and job identities, image and model digests, SBOM and vulnerability decision, policy version, cohort membership, privacy parameters, update hashes, aggregate metrics, leakage tests, approvers, release signature, deployment status, retention deadline and incident links.
+
+## Implementation sequence and acceptance
+
+1. Build three synthetic SharePoint sites and three synthetic Entra identities.
+2. Prove cross-site access denial and app-only boundary behavior.
+3. Deploy three isolated runtimes and one central FLARE service with fixed outbound routes.
+4. Run a signed, preinstalled no-data health job and collect correlated evidence.
+5. Run synthetic LoRA federation with canary secrets and minimum-cohort enforcement.
+6. Attempt malicious job, update isolation, route, identity and memorisation tests.
+7. Benchmark resources, update protection and recovery.
+8. Produce a risk-acceptance dossier before any real engagement pilot.
+
+Acceptance requires zero cross-site reads, no raw or derived private content at the hub, no direct site routes, reproducible signed releases, successful revocation and recovery, and documented residual privacy leakage. Legal and contractual permission remains a separate gate.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "docs/en/deployment.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fen%2Fgovernance.md> a pc:KnowledgeDocument ;
+    pc:content """# Governance
+
+[Overview](../../README.md) · Architecture (historical local source: `architecture.md`) · Deployment (historical local source: `deployment.md`) · Workflow (historical local source: `workflow.md`) · Toolchain (historical local source: `toolchain.md`) · Governance (historical local source: `governance.md`) · Deutsch (historical local source: `../de/governance.md`)
+
+## Governing principle
+
+Data access, local use, training use, cross-engagement transfer, aggregation, and model release are separate decisions. Permission at one stage does not imply permission at the next.
+
+```mermaid
+flowchart LR
+    A["Access"] --> B["Local use"]
+    B --> C["Training"]
+    C --> D["Export"]
+    D --> E["Aggregation"]
+    E --> F["Release"]
+```
+
+Each transition requires an explicit policy decision and evidence.
+
+## Information classes
+
+| Class | Typical content | Default treatment |
+|---|---|---|
+| Public | approved publications and public methods | eligible after rights check |
+| Reusable method | explicitly approved abstract methods | federatable after controls |
+| Confidential engagement | internal analysis and client processes | local only |
+| Highly sensitive | prices, bids, capacity, M&A, strategy, personal data | exclude from federation |
+| Unknown | unclear origin, rights, or purpose | deny |
+
+## Release gate
+
+A common adapter is only a release candidate when Legal, Competition/Antitrust, Privacy, Security, model risk, and engagement ownership have reviewed the defined purpose, evidence, attacks, and residual risks.
+
+Technical controls reduce risk; they do not create rights. Model updates may still reveal information. Failure to extract a canary demonstrates only that a defined test failed to extract it, not that leakage is impossible.
+
+## Repository publication
+
+This public repository contains descriptions only. [Publication Policy](../../PUBLICATION_POLICY.md) governs content admission, [Open-Source Tool Baseline](../../OPEN_SOURCE_BASELINE.md) governs tool claims, and the automated publication gate provides minimum scanning. Human review remains mandatory.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "docs/en/governance.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fen%2Ftoolchain.md> a pc:KnowledgeDocument ;
+    pc:content """# Toolchain
+
+[Overview](../../README.md) · Architecture (historical local source: `architecture.md`) · Deployment (historical local source: `deployment.md`) · Workflow (historical local source: `workflow.md`) · Toolchain (historical local source: `toolchain.md`) · Governance (historical local source: `governance.md`) · Deutsch (historical local source: `../de/toolchain.md`)
+
+## Recommended open-source-oriented stack
+
+| Layer | Candidate | Role | Position |
+|---|---|---|---|
+| Data preparation | [NeMo Curator](https://docs.nvidia.com/nemo/curator/latest/) | local filtering, deduplication, decontamination | targeted use |
+| Fine-tuning | [NeMo AutoModel](https://docs.nvidia.com/nemo/automodel/latest/) | local SFT and LoRA/PEFT | preferred training layer |
+| Federation | [NVIDIA FLARE](https://nvflare.readthedocs.io/en/main/) | orchestration, policy, protected aggregation | core federated layer |
+| Evaluation | [NeMo Evaluator](https://docs.nvidia.com/nemo/evaluator) plus custom tests | reproducible model evaluation | framework, not sole authority |
+| Post-training | [NeMo RL](https://docs.nvidia.com/nemo/rl/index.html) | preference learning or RL | later, after reliable feedback |
+| Scale-up | [NeMo Framework](https://docs.nvidia.com/nemo-framework/index.html) / [Megatron Core](https://docs.nvidia.com/megatron-core/developer-guide/latest/) | large or distributed training | only after measured need |
+| Inference | [TensorRT-LLM](https://docs.nvidia.com/tensorrt-llm/) | optional local optimisation | after model validation |
+
+The exact release, repository licence, bundled dependencies, container terms, and model licence require verification before implementation. See [Open-Source Tool Baseline](../../OPEN_SOURCE_BASELINE.md).
+
+[NVIDIA NIM](https://docs.nvidia.com/nim/large-language-models/latest/introduction.html) and [NeMo Microservices](https://docs.nvidia.com/nemo/microservices/latest/) are not part of the strict open-source baseline. They may be compared as product options but require a separate commercial and legal decision.
+
+## Product and service reference { #product-and-service-reference }
+
+The links below lead to official product or project documentation. Inclusion explains the architecture; it does not approve a licence, subscription, model, deployment, or specific release.
+
+### Microsoft and cloud platform
+
+| Product or service | What it is | Role and boundary in this design | Official reference |
+|---|---|---|---|
+| Microsoft 365 | Microsoft's cloud productivity and collaboration suite | tenant boundary containing the authorised source estate | [Microsoft 365 documentation](https://learn.microsoft.com/en-us/microsoft-365/) |
+| SharePoint Online | document and collaboration service within Microsoft 365 | authoritative document store, permissions, versions, retention, and labels | [SharePoint introduction](https://learn.microsoft.com/en-us/sharepoint/introduction) |
+| Microsoft Entra ID | cloud identity and access-management service | authenticates people and gives each engagement workload a separately governed identity | [What is Microsoft Entra?](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra) |
+| Microsoft Graph | REST API and SDK gateway to Microsoft cloud data | read-only access path to explicitly assigned SharePoint resources; not a new permission system | [Microsoft Graph overview](https://learn.microsoft.com/en-us/graph/overview) |
+| Microsoft Purview Information Barriers | policy controls restricting communication and collaboration between defined segments | supports human and site separation; app-only access still needs an independent boundary review | [Information Barriers with SharePoint](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint) |
+| Microsoft Azure | commercial cloud platform | hosts the isolated engagement spokes and central platform hub; outside the strict OSS baseline | [Azure documentation](https://learn.microsoft.com/en-us/azure/) |
+| Azure Virtual Network | isolated software-defined network in Azure | forms each hub or spoke network boundary and carries explicitly allowed routes only | [Virtual Network overview](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview) |
+| Azure Kubernetes Service (AKS) | managed Kubernetes service | one possible workload runtime; namespaces alone are not treated as the production information barrier | [AKS overview](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) |
+| Azure Virtual Machines / VM Scale Sets | managed virtual-compute instances and scalable groups | alternative hardened runtime where dedicated infrastructure is preferred over AKS | [Virtual Machines](https://learn.microsoft.com/en-us/azure/virtual-machines/overview) · [VM Scale Sets](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/overview) |
+| Azure Private Link Service | private connectivity for a service through Azure private endpoints | optional private exposure of the central FLARE endpoint across network boundaries | [Private Link Service overview](https://learn.microsoft.com/en-us/azure/private-link/private-link-service-overview) |
+| Azure Key Vault | managed store for keys, secrets, and certificates | possible protected storage for per-engagement keys and FLARE site credentials | [Key Vault overview](https://learn.microsoft.com/en-us/azure/key-vault/general/overview) |
+
+### Open data and packaging components
+
+| Component | What it is | Role and boundary in this design | Official reference |
+|---|---|---|---|
+| PostgreSQL | open-source relational database | optional local metadata and evidence store inside an engagement cell | [PostgreSQL documentation](https://www.postgresql.org/docs/) |
+| pgvector | open-source PostgreSQL extension for vector similarity search | optional local retrieval index; vectors remain private to the engagement | [pgvector project and licence](https://github.com/pgvector/pgvector) |
+| Open Container Initiative (OCI) | open specifications for container images, runtimes, and distribution | interoperability basis for the private image registry; not a registry product | [OCI specifications](https://opencontainers.org/) |
+
+### Publication layer
+
+| Product | What it is | Use in this repository | Official reference |
+|---|---|---|---|
+| GitHub Pages | static website hosting from a GitHub repository | publishes the reviewed Markdown presentation from the committed source | [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) |
+| Material for MkDocs | open-source documentation theme and site generator integration | renders the bilingual presentation; the exact dependency is pinned in [`requirements-pages.txt`](https://github.com/ofunk-nvidia/Federated/blob/main/requirements-pages.txt) | [Material for MkDocs documentation](https://squidfunk.github.io/mkdocs-material/) |
+| Mermaid | text-based diagram syntax and renderer | keeps architecture diagrams reviewable in Markdown and renderable on GitHub | [Mermaid documentation](https://mermaid.js.org/intro/) |
+
+## Key terms
+
+| Term | Meaning here |
+|---|---|
+| RAG | retrieval-augmented generation: retrieve authorised local evidence at request time instead of placing that evidence in shared model weights |
+| SFT | supervised fine-tuning on reviewed input/output examples |
+| LoRA / PEFT | parameter-efficient tuning methods that update a small adapter rather than every base-model parameter |
+| Differential privacy (DP) | calibrated noise and contribution limits used to reduce, not eliminate, disclosure risk |
+| HSM | hardware security module used to protect cryptographic keys and signing operations |
+| SBOM | software bill of materials listing software components and versions for review and vulnerability management |
+
+## Responsibility split
+
+```mermaid
+flowchart TD
+    C["NeMo Curator\\nlocal data quality"] --> A["NeMo AutoModel\\nlocal LoRA training"]
+    A --> F["NVIDIA FLARE\\nfederated orchestration"]
+    F --> E["Evaluator and custom gates"]
+    E --> R["Optional NeMo RL\\nlater post-training"]
+```
+
+## Selection principle
+
+The stack is modular. NVIDIA FLARE does not decide data rights or replace the local trainer. NeMo tools do not replace engagement access control, independent legal review, or leakage testing. Every component must earn its place through a measured POC.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "docs/en/toolchain.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:document:docs%2Fen%2Fworkflow.md> a pc:KnowledgeDocument ;
+    pc:content """# Workflow
+
+[Overview](../../README.md) · Architecture (historical local source: `architecture.md`) · Deployment (historical local source: `deployment.md`) · Workflow (historical local source: `workflow.md`) · Toolchain (historical local source: `toolchain.md`) · Governance (historical local source: `governance.md`) · Deutsch (historical local source: `../de/workflow.md`)
+
+## Controlled learning cycle
+
+```mermaid
+flowchart TD
+    A["Authorised local sources"] --> B["Rights and sensitivity classification"]
+    B --> C{"Permitted use"}
+    C -->|"local only"| D["Private RAG or adapter"]
+    C -->|"federatable"| E["Local LoRA training"]
+    C -->|"blocked"| F["Reject and audit"]
+    E --> G["Parameter, privacy, and leakage checks"]
+    G --> H["Protected cohort aggregation"]
+    H --> I["Independent release evaluation"]
+```
+
+## Proof-of-concept sequence
+
+| Stage | Question | Exit evidence |
+|---|---|---|
+| 0. Decisions | What is allowed, useful, and measurable? | threat model, licences, owners, metrics |
+| 1. Isolation | Can three synthetic sites remain separated? | negative access tests |
+| 2. Local baseline | Does local RAG or LoRA add value? | frozen-base comparison |
+| 3. Federation | Can compatible adapters be aggregated? | reproducible cross-site run |
+| 4. Privacy | What do clipping, DP, or protected aggregation cost? | utility/privacy benchmark |
+| 5. Red team | Can canaries or site identity be extracted? | documented attack results |
+| 6. Decision | Is a customer lab justified? | go, change, or stop recommendation |
+
+## Minimum release evidence
+
+- provenance and usage class for every training example;
+- exact model, adapter, job, policy, and dependency versions;
+- minimum-cohort enforcement and update-schema validation;
+- utility comparison with a frozen base model and local-only alternatives;
+- memorisation, extraction, membership, and cross-engagement tests;
+- signed approvals and documented residual risks;
+- recall, revocation, incident, and engagement-exit procedure.
+
+The POC described here is a blueprint only. Execution belongs in a separate approved private repository.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "docs/en/workflow.md" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-1> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-1> ;
+    pc:identifier "project-rule-1" ;
+    pc:mappingStatus "core" ;
+    pc:order 1 ;
+    pc:reviewNumber "1" ;
+    pc:scope <urn:local-project:github%2Fofunk-nvidia%2FFederated:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> ;
+    pc:text """# Agent instructions
+
+""" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-10> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-10> ;
+    pc:identifier "project-rule-10" ;
+    pc:mappingStatus "core" ;
+    pc:order 10 ;
+    pc:reviewNumber "10" ;
+    pc:scope <urn:local-project:github%2Fofunk-nvidia%2FFederated:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> ;
+    pc:text """## RDF knowledge authority
+
+Maintain these instructions and the fixed operational documentation views in [rdf/knowledge.ttl](ed69191d7237-knowledge.ttl). Run `python scripts/rdf_project.py validate`, `preview`, then `apply`; see [rdf/README.md](3cc8c45f2e96-README.md). Native code, domain models, data, existing document generators and private runtime files retain their own formats and authority.
+""" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-2> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-2> ;
+    pc:identifier "project-rule-2" ;
+    pc:mappingStatus "core" ;
+    pc:order 2 ;
+    pc:reviewNumber "2" ;
+    pc:scope <urn:local-project:github%2Fofunk-nvidia%2FFederated:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> ;
+    pc:text """## Authoritative local project operation (2026-10-17)
+
+The current project folder below `C:\\of\\srv` is authoritative. Development, checks and local delivery require neither Git nor a `.git` directory. This workspace is outside OneDrive; automatic cloud synchronization and OneDrive version history do not cover new changes. Independent backup and recovery have not been verified.
+
+Saved results and relevant local checks complete local work. Commits, branches, pushes, pull requests, remote parity, CI and cloud deployment are not general completion requirements. GitHub/GitLab accounts remain available; fetch, pull, push, PR/MR and publication require an explicit instruction. Publication retains its own confidentiality, licence, security and provider reviews.
+
+This operating rule supersedes earlier GitOps, GitHub-first, mandatory commit/push and hosting requirements in this project. Historical Git hashes, source URLs and release evidence remain provenance. Optional release tooling may retain fail-closed Git-bound publication checks; those checks are not a prerequisite for normal local development.
+
+These instructions apply to the entire repository. They are deliberately kept outside the executive-facing `README.md`.
+
+""" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-3> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-3> ;
+    pc:identifier "project-rule-3" ;
+    pc:mappingStatus "core" ;
+    pc:order 3 ;
+    pc:reviewNumber "3" ;
+    pc:scope <urn:local-project:github%2Fofunk-nvidia%2FFederated:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> ;
+    pc:text """## Language
+
+User input may be in any language. English is the leading and canonical output language for both repositories. Normal agent responses, plans, reports, commit messages, issues, and pull requests use English unless the user explicitly asks for another language in the conversation.
+
+Public presentation content follows two controlled, monolingual paths:
+
+- English: `README.md` and `docs/en/`
+- German: `de/README.md` and `docs/de/`
+
+Every material presentation change updates both language paths in the same local change. The two paths use the same information architecture, navigation order, diagrams, decisions, and semantic content. Do not create bilingual body text. A compact language-switch link is permitted. English resolves ambiguity and is updated first; German is a faithful branch, not an independent concept.
+
+Top-level governance files are canonical English. German reader-facing translations live under `de/`. Machine-facing configuration and code remain language-neutral where practical.
+
+The `Federated` and `FederatedCoding` repositories may share structure and governance while that saves work. They are allowed to diverge when their partner-specific concepts require it; cross-repository synchronisation is not a permanent requirement. Language-path synchronisation inside each repository remains required.
+
+""" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-4> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-4> ;
+    pc:identifier "project-rule-4" ;
+    pc:mappingStatus "core" ;
+    pc:order 4 ;
+    pc:reviewNumber "4" ;
+    pc:scope <urn:local-project:github%2Fofunk-nvidia%2FFederated:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> ;
+    pc:text """## Repository purpose
+
+This is a public, documentation-only reference architecture and GitHub-native presentation. Maintain its explanation of tools, workflows, decisions, risks, and evidence. Do not turn it into an implementation repository.
+
+""" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-5> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-5> ;
+    pc:identifier "project-rule-5" ;
+    pc:mappingStatus "core" ;
+    pc:order 5 ;
+    pc:reviewNumber "5" ;
+    pc:scope <urn:local-project:github%2Fofunk-nvidia%2FFederated:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> ;
+    pc:text """## Required reading
+
+Before changing the repository, read:
+
+1. `README.md`
+2. `PUBLICATION_POLICY.md`
+3. `OPEN_SOURCE_BASELINE.md`
+4. `CONTRIBUTING.md`
+5. `THIRD_PARTY_NOTICES.md`
+6. the corresponding English and German presentation pages affected by the change
+
+""" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-6> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-6> ;
+    pc:identifier "project-rule-6" ;
+    pc:mappingStatus "core" ;
+    pc:order 6 ;
+    pc:reviewNumber "6" ;
+    pc:scope <urn:local-project:github%2Fofunk-nvidia%2FFederated:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> ;
+    pc:text """## Operating rules
+
+- Add only Markdown, Mermaid, project-owned visuals, or small synthetic non-operational fragments permitted by the publication policy.
+- Never add or process client, engagement, employer, partner, personal, confidential, privileged, or production material.
+- Never add datasets, source repositories, model weights, adapters, checkpoints, embeddings, prompts or outputs from engagements, training runs, executable POCs, credentials, deployment configuration, or customer deliverables.
+- Reference open-source tools by canonical link and verified licence; do not vendor their code here.
+- Treat public availability, downloadable weights, and source availability as insufficient evidence of an open-source licence.
+- Use official primary sources for technical claims and record exact versions when recommending implementation dependencies.
+- Do not describe NVIDIA NIM or NeMo Microservices as part of the strict open-source baseline.
+- Do not claim that federated learning or open source eliminates copyright, competition, confidentiality, privacy, trade-secret, contractual, or security risk.
+- Keep the local project folder authoritative and retain portable Markdown, Mermaid, SVG or reviewed raster visuals. Do not introduce PDF or PowerPoint deliverables.
+- Keep changes small, reviewable, and reversible. Preserve an executive-readable narrative in `README.md`; put agent mechanics and contribution controls in their dedicated files.
+- Keep the English and German presentation navigation structurally identical and verify every relative link.
+- Record incorporated external excerpts or assets in `THIRD_PARTY_NOTICES.md` before merge.
+- Run `python scripts/check_public_content.py` after every change. A passing scan never replaces human provenance, licence, confidentiality, privacy, and trademark review.
+- Treat Markdown in the repository as the only presentation source. Never hand-edit or commit `.pages-src/` or `.pages-site/`; they are generated by `scripts/build_pages.sh`.
+- Keep `mkdocs.yml` navigation symmetric across the English and German paths. Run a strict Pages build after navigation or presentation-layer changes.
+- When publication is explicitly requested, verify that Pages serves the selected reviewed snapshot; failed publication does not invalidate completed local work.
+- Finish local changes after relevant local validation. Publish only on explicit instruction and record the selected snapshot, review and publication checks.
+- Use the `ofunk-nvidia` GitHub identity exclusively for every remote write, branch, pull-request, review, and merge action in this professional repository. The `ofunk` identity is not authorised for this repository and must not be used.
+- An instruction to edit locally does not authorise a remote write, merge or deployment; retain the publication checklist for a separately requested publication.
+- External contributions still require `ofunk-nvidia` CODEOWNER approval. Never bypass required pull requests, publication checks, external-contribution review, fork-workflow approval, or default-branch protections. Do not grant write access to simplify a contribution.
+- Keep pull-request workflows read-only and secret-free; do not introduce privileged or indirect PR triggers, mutable action tags, or self-hosted runners for untrusted changes.
+
+""" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-7> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-7> ;
+    pc:identifier "project-rule-7" ;
+    pc:mappingStatus "core" ;
+    pc:order 7 ;
+    pc:reviewNumber "7" ;
+    pc:scope <urn:local-project:github%2Fofunk-nvidia%2FFederated:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> ;
+    pc:text """## Stop conditions
+
+Stop and request explicit approval before accessing a real tenant, repository, or customer environment; accepting model-specific terms; using non-public material; incurring cost; deploying infrastructure; or creating a separate implementation repository.
+
+Any POC or customer implementation must live in a separate, explicitly approved private repository and isolated environment. Only reviewed, sanitised, non-client-specific findings may return here.
+
+""" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-8> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-8> ;
+    pc:identifier "project-rule-8" ;
+    pc:mappingStatus "core" ;
+    pc:order 8 ;
+    pc:reviewNumber "8" ;
+    pc:scope <urn:local-project:github%2Fofunk-nvidia%2FFederated:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> ;
+    pc:text """## Documentation workflow
+
+1. Inspect the current repository and applicable governance files.
+2. Verify time-sensitive technical and licence claims against primary sources.
+3. Update the smallest coherent documentation unit.
+4. Prefer compact diagrams and tables when they materially improve understanding.
+5. Run the publication gate.
+6. Report the changed files, sources, assumptions, and residual risks.
+
+""" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:rule:project-rule-9> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk-nvidia%2FFederated:decision:project-rule-9> ;
+    pc:identifier "project-rule-9" ;
+    pc:mappingStatus "core" ;
+    pc:order 9 ;
+    pc:reviewNumber "9" ;
+    pc:scope <urn:local-project:github%2Fofunk-nvidia%2FFederated:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> ;
+    pc:text """## Suggested agent prompts
+
+For a documentation update:
+
+> Update only the public reference architecture. Verify primary-source links, tool licences, workflow descriptions, risks, and GitHub-renderable visuals. Do not add or run a POC, customer material, datasets, model artefacts, deployment configuration, or copied third-party content. Run the publication gate and report every material source and assumption.
+
+For a separate POC proposal:
+
+> Draft a self-contained plan for a new private POC repository using synthetic data only. Include approvals, licences, isolation tests, leakage tests, exit criteria, and repository boundaries. Do not create implementation files or execute training in this public reference repository.
+
+
+""" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:scope:local-project> a pc:Scope ;
+    rdfs:label "Federated" .
+
+<urn:local-project:github%2Fofunk-nvidia%2FFederated:source:rdf%2Fknowledge.ttl> a pc:Source ;
+    pc:path "rdf/knowledge.ttl" ;
+    pc:sha256 "0000000000000000000000000000000000000000000000000000000000000000" .
